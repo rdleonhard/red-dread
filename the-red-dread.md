@@ -126,7 +126,7 @@ The one study cited here on timing has the order reversed for algae as a whole: 
 
 ---
 
-## 7. The Red Death: how the first multicellular lineage ended
+## 7. How the first multicellular lineage ended
 
 *Added 20 December 2026, briefly, as speculation. Unlike the rest of this paper, this section depends on the companion paper [The Great Tumor](https://github.com/rdleonhard/great-tumor), which describes the lineage in question.*
 
@@ -134,7 +134,7 @@ The one study cited here on timing has the order reversed for algae as a whole: 
 
 **The first multicellular eukaryote had no predators, but many specialists lived on its waste.**
 
-**Red algae then consumed it entirely, to the point that the red algae themselves began to decline.** I call this the Red Death. It is my hypothesis for how that lineage went extinct.
+**Red algae then consumed it entirely, to the point that the red algae themselves began to decline.** This is part of what I call the Red Dread. It is my hypothesis for how that lineage went extinct.
 
 **A good contender for its remains is the coral reef.** After the extinction, the ecosystem adapted to feed on what was left, and the solid waste of that feeding gave the reef its skeleton.
 
@@ -167,8 +167,7 @@ I use these terms in my own notes. I record them here with the date, 20 December
 | My term | Standard description |
 |---|---|
 | The Red | Red algae together with their associated prokaryotes |
-| Red Dread | The period of universal exposure in section 2 |
-| Red Death | The extinction of the first multicellular eukaryote by red algae, in section 7 |
+| Red Dread | The period of universal exposure in section 2, and with it the extinction of the first multicellular eukaryote in section 7 |
 | Great Tumor | The first multicellular eukaryote at its greatest extent, as described in the companion paper |
 | Crew | The vertically transmitted editing consortium |
 | Hull | The body of a multicellular host |

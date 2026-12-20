@@ -126,7 +126,35 @@ The one study cited here on timing has the order reversed for algae as a whole: 
 
 ---
 
-## 7. What would count against the whole
+## 7. The Red Death: how the first multicellular lineage ended
+
+*Added 20 December 2026, briefly, as speculation. Unlike the rest of this paper, this section depends on the companion paper [The Great Tumor](https://github.com/rdleonhard/great-tumor), which describes the lineage in question.*
+
+### Leonhard's view
+
+**The first multicellular eukaryote had no predators, but many specialists lived on its waste.**
+
+**Red algae then consumed it entirely, to the point that the red algae themselves began to decline.** I call this the Red Death. It is my hypothesis for how that lineage went extinct.
+
+**A good contender for its remains is the coral reef.** After the extinction, the ecosystem adapted to feed on what was left, and the solid waste of that feeding gave the reef its skeleton.
+
+### Claude's pushback
+
+*Timing.* The companion paper's candidate for the first lineage is the Gabon biota, about 2.1 billion years old, which disappears from the record when oxygen fell. The oldest probable red algae are about 1.6 billion years old ([Bengtson et al. 2017](https://doi.org/10.1371/journal.pbio.2000735)), and the biomarker rise of red algae is placed before the first great glaciation, in rocks about 780 to 729 million years old ([Zumberge et al. 2020](https://doi.org/10.1111/gbi.12378)). So if the Gabon organism was the first lineage, either it outlived Gabon by at least 450 million years without leaving a known trace, or the red algae were not what ended it. The companion paper already has an ordinary ending on the table, falling oxygen, and the author will need to say which ending applies where.
+
+*Mechanism.* Red algae make their own food from light, so "consumed" needs a mechanism: overgrowth, poisoning or parasitism. Parasitism has arisen in red algae more than a hundred times, but those parasites attack their own close relatives, other red algae ([Freese & Lane 2017](https://doi.org/10.1016/j.molbiopara.2017.04.006)).
+
+*The decline.* I know of no evidence that red algae declined; they are diverse today. Section 6 already gives glaciation as what ended their dominance, so there are now two causes offered for one decline.
+
+*Reefs.* The mineral of a living reef is laid down by the coral animals, and by coralline red algae that cement it, as they grow. That second fact is a point of contact with this paper, and coral larvae settle preferentially on those algae ([Tebben et al. 2015](https://doi.org/10.1038/srep10803)). But it is growth by living organisms and not the residue of something older, and the reef-building corals of today are far younger than any date in this section. I state the reef points from general knowledge.
+
+### Leonhard's response
+
+*[Not yet written.]*
+
+---
+
+## 8. What would count against the whole
 
 *[Not yet written. Candidates drawn from the sections above, for the author's decision: the red-light test in section 3 giving no response, or a response that persists in germ-free animals; a gene tree for animal visual pigments in which long-wavelength sensitivity is not the earliest branch; the Ghostwriter conjecture failing one of its own stated tests.]*
 
@@ -140,6 +168,8 @@ I use these terms in my own notes. I record them here with the date, 20 December
 |---|---|
 | The Red | Red algae together with their associated prokaryotes |
 | Red Dread | The period of universal exposure in section 2 |
+| Red Death | The extinction of the first multicellular eukaryote by red algae, in section 7 |
+| Great Tumor | The first multicellular eukaryote at its greatest extent, as described in the companion paper |
 | Crew | The vertically transmitted editing consortium |
 | Hull | The body of a multicellular host |
 
@@ -147,6 +177,7 @@ I use these terms in my own notes. I record them here with the date, 20 December
 
 - Water absorbs red light within the first metres, leaving blue and green at depth (section 4).
 - Animal visual pigments are unrelated to microbial light-driven pumps (section 5).
+- That reef mineral is laid down by living corals and coralline red algae, and that today's reef-building corals are geologically young (section 7).
 
 ## How this was made
 
@@ -160,6 +191,7 @@ The claims are the author's. Claude, Anthropic's AI model, wrote the sections he
 - Brocks JJ et al. (2023). *Nature* 618: 767–773. [10.1038/s41586-023-06170-w](https://doi.org/10.1038/s41586-023-06170-w)
 - Coates MM et al. (2006). *Journal of Experimental Biology* 209: 3758–3765. [10.1242/jeb.02431](https://doi.org/10.1242/jeb.02431)
 - Douglas RH et al. (1999). *Vision Research* 39: 2817–2832. [10.1016/s0042-6989(98)00332-0](https://doi.org/10.1016/s0042-6989(98)00332-0)
+- Freese JM, Lane CE (2017). *Molecular and Biochemical Parasitology* 214: 105–111. [10.1016/j.molbiopara.2017.04.006](https://doi.org/10.1016/j.molbiopara.2017.04.006)
 - Garm A et al. (2007). *Journal of Comparative Physiology A* 193: 547–557. [10.1007/s00359-007-0211-4](https://doi.org/10.1007/s00359-007-0211-4)
 - Hatfield BM et al. (2023). *PNAS* 120(38): e2309632120. [10.1073/pnas.2309632120](https://doi.org/10.1073/pnas.2309632120)
 - Kanaya HJ et al. (2020). *Science Advances*. [10.1126/sciadv.abb9415](https://doi.org/10.1126/sciadv.abb9415)

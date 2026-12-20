@@ -22,7 +22,7 @@ This is Leonhard's conjecture about red algae and animals. It starts from his [G
 ## What the conjecture does not say
 
 - **It does not say any of this has been observed.** Every item is a prediction.
-- **It does not stand alone.** It depends on the Ghostwriter conjecture. It does not depend on [The Great Tumor](https://github.com/rdleonhard/great-tumor), its companion paper, and that paper does not depend on it.
+- **It does not stand alone.** It depends on the Ghostwriter conjecture. Apart from claim 7 below, it does not depend on [The Great Tumor](https://github.com/rdleonhard/great-tumor), its companion paper, and that paper does not depend on it.
 - **It does not say red light makes people sleepy.** The two human trials cited in the paper point in different directions, and the test below is on a jellyfish.
 
 ## The claims
@@ -35,6 +35,7 @@ This is Leonhard's conjecture about red algae and animals. It starts from his [G
 | 4 | Red algal pigments record an origin beneath organisms that absorbed red light | Absorption of red light by water is the standard explanation |
 | 5 | Colour discrimination originated in prokaryotes; red came first in animals | Not yet tested against the gene tree of animal visual pigments |
 | 6 | Red algal dominance contributed to glaciation, which ended it | Held loosely; timing fits for red algae, cause is not shown |
+| 7 | The Red Death: red algae consumed the first multicellular eukaryote to extinction, then declined; coral reefs are a contender for its remains | Speculation, added briefly. The dates do not yet meet, and no decline of red algae is documented |
 
 Sources, and a list of the statements that still lack one, are in [the paper](the-red-dread.md).
 

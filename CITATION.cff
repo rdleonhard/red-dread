@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+message: "If you use this paper, please cite it as below."
+title: "The Red Dread: A conjecture that red algae were a universal selective pressure on animals, and that sleep originated as a bacterially signalled response to them"
+type: dataset
+authors:
+  - family-names: Leonhard
+    given-names: Robert Donald
+date-released: 2026-12-20
+url: "https://github.com/rdleonhard/red-dread"
+repository-code: "https://github.com/rdleonhard/red-dread"
+abstract: "A working paper stating an untested conjecture, resting on the Ghostwriter conjecture: that every animal lineage was exposed to toxic red algae and adapted or went extinct, and that behavioural quiescence in animals originated as a response in which vertically transmitted bacteria detected light of the red algal spectrum and signalled the host through melatonin. It proposes a red-light test on a colour-blind cnidarian, germ-free and recolonised. Each claim is printed with an objection beside it."
+keywords:
+  - evolutionary biology
+  - red algae
+  - sleep
+  - melatonin
+  - symbiosis
+  - Neoproterozoic
+  - conjecture
+  - open science
+preferred-citation:
+  type: unpublished
+  title: "The Red Dread: A conjecture that red algae were a universal selective pressure on animals, and that sleep originated as a bacterially signalled response to them"
+  authors:
+    - family-names: Leonhard
+      given-names: Robert Donald
+  year: 2026
+  month: 12
+  url: "https://github.com/rdleonhard/red-dread"
+  notes: "Working draft, 20 December 2026"

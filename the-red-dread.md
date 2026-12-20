@@ -1,0 +1,172 @@
+# The Red Dread
+
+## A conjecture that red algae were a universal selective pressure on animals, and that sleep originated as a bacterially signalled response to them
+
+20 December 2026 · Robert Donald Leonhard, J.D., LL.M.
+
+> **Working draft, first posted 20 December 2026.** My responses to the pushback are not yet written. Each will be added under its section with its date. An objection I have not yet answered is not one I have conceded.
+
+> **Read this first.** This paper is a conjecture. It has not been tested, and I cannot test it. It is neither proven nor disproven. It depends on the [Ghostwriter conjecture](https://github.com/rdleonhard/ghostwriter-conjecture): if that conjecture is wrong, the mechanism claimed here for sleep has no basis. It is a companion to [The Great Tumor](https://github.com/rdleonhard/great-tumor), and neither of the two rests on the other.
+
+> **How each section is laid out.** My view comes first. Then pushback from Claude, Anthropic's AI model, written by Claude and signed as such. Then my response. Tests marked † were worked out in discussion with Claude. The claims are mine. Linked papers show only what those papers show.
+
+> **Where this came from.** These claims were first put on the record in my [claims register of 20 December 2026](https://github.com/rdleonhard/ghostwriter-conjecture/blob/main/journal/2026-12-20-claims-register.md), section B, and appeared the same day in the first posting of The Great Tumor. They were moved here to stand as a paper of their own. My view sections are unchanged from that posting.
+
+---
+
+## 1. The premise this rests on
+
+A multicellular eukaryote cannot originate a major adaptation on its own. Heritable novelty in multicellular eukaryotes is supplied by prokaryotes that are transmitted vertically with the host germline. I call the prokaryote that does this the editor.
+
+That is the Ghostwriter conjecture. It is argued, with its thirteen hypotheses, in [its own paper](https://github.com/rdleonhard/ghostwriter-conjecture/blob/main/evolutionary_mechanism.md) and is not re-argued here.
+
+---
+
+## 2. The claim: universal exposure to red algae
+
+### Leonhard's view
+
+**Every animal lineage has been exposed to toxic red algae, and adapted to them or went extinct.** This prediction is required. Many early animal innovations are responses to that exposure. If an animal lineage is shown never to have been exposed, the claim fails.
+
+*Candidate interval†:* about 780 to 717 million years ago, where one study interprets sterane biomarkers as a rise of red algae ([Zumberge et al. 2020](https://doi.org/10.1111/gbi.12378)).
+
+*Counts against it so far:* another group interprets the same interval as dominated by bacteria ([Brocks et al. 2017](https://doi.org/10.1038/nature23457)). Coral larvae today settle preferentially on red coralline algae ([Tebben et al. 2015](https://doi.org/10.1038/srep10803)). I have no evidence yet linking any animal skeleton or spine to red algae.
+
+**Red algal toxin release is induced by cues from active animals.**
+
+*Test†:* measure halogenated metabolite release from a red macroalga with and without an active animal beneath it.
+
+### Claude's pushback
+
+The failure condition for the first claim is one the rock record cannot deliver: nobody can show that a lineage went seven hundred million years without meeting a red alga. As written the claim is safe from the evidence, which is a weakness, not a strength. The losable part is its consequences: a named innovation, in a named lineage, with a stated reason it must be a response to red algae and a result that would show it is not. Section 3 is the one place the paper does this. The induced-release test is a clean experiment and can be run as stated; it tests present-day behaviour of the alga and says nothing about the Tonian.
+
+Two points on timing, one each way. The disagreement the author lists against himself has narrowed: the group he cites as reading that interval as bacterial has since reported that modern eukaryotes began to appear in the Tonian, "fuelled by the proliferation of red algae" by around 800 million years ago ([Brocks et al. 2023](https://doi.org/10.1038/s41586-023-06170-w)). That supports his candidate interval. Against that, fossils read as probable red algae are about 1.6 billion years old ([Bengtson et al. 2017](https://doi.org/10.1371/journal.pbio.2000735)), so the interval marks when red algae became abundant, not when they arose, and the claim has to say which of the two the exposure depends on.
+
+### Leonhard's response
+
+*[Not yet written.]*
+
+---
+
+## 3. Sleep
+
+### Leonhard's view
+
+**Behavioural quiescence in animals originated as a response to red algae.** Vertically transmitted bacteria detected light of the red algal spectrum and signalled the host to stop moving and sink. Melatonin is that signal, and sleep descends from this response.
+
+*Prediction:* light matching the spectrum transmitted or emitted by red algae induces quiescence and raises melatonin in marine invertebrates.
+
+*Test†:* measure the spectrum beneath a red macroalga in bright light. Expose a cnidarian that has no long-wavelength photoreceptor and no algal endosymbionts to that spectrum. Box jellyfish eyes carry a single opsin peaking near 500 nm and are colour-blind ([Coates et al. 2006](https://doi.org/10.1242/jeb.02431); [Garm et al. 2007](https://doi.org/10.1007/s00359-007-0211-4)), so a response to red cannot come from the eyes. Repeat with germ-free animals, then with the microbiota restored.
+
+*Result that supports the claim:* quiescence under the red algal spectrum that is lost in germ-free animals and returns when the microbiota is restored.
+
+*Results that count against it:* no response to the spectrum, or a response that persists in germ-free animals.
+
+*Background:* melatonin promotes a sleep-like state in *Hydra* ([Kanaya et al. 2020](https://doi.org/10.1126/sciadv.abb9415)), arrests the swimming cilia of annelid larvae at night ([Tosches et al. 2014](https://doi.org/10.1016/j.cell.2014.07.042)) and induces dormant cysts in a dinoflagellate ([Balzer & Hardeland 1991](https://doi.org/10.1126/science.1876838)). A non-photosynthetic bacterium uses a bacteriophytochrome that senses red and far-red light as an anticipatory stress cue ([Hatfield et al. 2023](https://doi.org/10.1073/pnas.2309632120)).
+
+*Counts against it so far:* melatonin tracks darkness in every organism tested, and nightfall alone could explain a universal night signal. In one human trial red light before sleep raised alertness ([Pan et al. 2023](https://doi.org/10.3389/fpsyt.2023.1200350)). A smaller trial found that red light raised serum melatonin ([Zhao et al. 2012](https://doi.org/10.4085/1062-6050-47.6.08)).
+
+### Claude's pushback
+
+This is the strongest section, because it names a result that would count against it. Three limits on what a positive result would show. It would show that microbes mediate a red-light response in one living animal today, not that sleep began that way. Germ-free animals are often unwell in ways that change behaviour, so the restored-microbiota arm carries the whole comparison and needs a control in which unrelated bacteria are returned. And the published proposal for where melatonin synthesis came from traces it to the ancestors of mitochondria and chloroplasts ([Tan et al. 2013](https://doi.org/10.1111/jpi.12026)), which Leonhard has ruled do not count as the editor; the claim here needs a later, separate bacterial source.
+
+### Leonhard's response
+
+*[Not yet written.]*
+
+---
+
+## 4. Why red algae are red
+
+### Leonhard's view
+
+**Red algal pigmentation records where the lineage originated.** Red algae arose beneath organisms that absorbed red light, and their pigments are adapted to the remaining wavelengths.
+
+### Claude's pushback
+
+The standard explanation needs no overlying organism: water itself absorbs red light within the first metres, so anything photosynthesising at depth is left with blue and green, which is what red algal pigments collect. To count as evidence for this history, the claim needs a feature of the pigments that absorption by water alone does not predict. I state the optics from general knowledge and have not pinned it to a source here.
+
+### Leonhard's response
+
+*[Not yet written.]*
+
+---
+
+## 5. Colour discrimination
+
+### Leonhard's view
+
+**Colour discrimination originated in prokaryotes and was later acquired by animals.** Long-wavelength (red) discrimination was the first colour discrimination in animals.
+
+*Background:* a single cyanobacterial cell focuses light as a lens and steers by the image ([Schuergers et al. 2016](https://doi.org/10.7554/eLife.12620)). A deep-sea dragonfish extends its red sensitivity with derivatives of bacteriochlorophyll in its retina ([Douglas et al. 1999](https://doi.org/10.1016/s0042-6989(98)00332-0)).
+
+### Claude's pushback
+
+Neither background paper bears on what came first. The cyanobacterium senses the direction of light, which is not telling colours apart, and the dragonfish is a late deep-sea specialist. The second sentence, though, is a prediction that a gene tree can decide: if the earliest split among animal visual pigments is not the long-wavelength one, it fails. Animal visual pigments are generally held to be an animal gene family unrelated to the light-driven pumps of microbes; I state that from general knowledge and have not pinned it to a source here, and it is the fact this claim has to get past.
+
+### Leonhard's response
+
+*[Not yet written.]*
+
+---
+
+## 6. Glaciation
+
+### Leonhard's view
+
+**Red algal dominance contributed to glaciation, and glaciation ended that dominance.** I hold this one loosely. The geology is not my subject.
+
+### Claude's pushback
+
+The one study cited here on timing has the order reversed for algae as a whole: it places their rise between the two great glaciations, 659 to 645 million years ago, and attributes it to nutrients released as the first one ended ([Brocks et al. 2017](https://doi.org/10.1038/nature23457)). On that reading ice came first and helped the algae, where this claim has algae first and ice ending them. For red algae specifically the order the author needs is available: the same group later placed their proliferation by about 800 million years ago, before the first glaciation ([Brocks et al. 2023](https://doi.org/10.1038/s41586-023-06170-w)). Neither paper shows that the algae caused the ice or that the ice ended them. Since the author holds this claim loosely and nothing else in the paper rests on it, it could be dropped without loss.
+
+### Leonhard's response
+
+*[Not yet written.]*
+
+---
+
+## 7. What would count against the whole
+
+*[Not yet written. Candidates drawn from the sections above, for the author's decision: the red-light test in section 3 giving no response, or a response that persists in germ-free animals; a gene tree for animal visual pigments in which long-wavelength sensitivity is not the earliest branch; the Ghostwriter conjecture failing one of its own stated tests.]*
+
+---
+
+## My shorthand
+
+I use these terms in my own notes. I record them here with the date, 20 December 2026.
+
+| My term | Standard description |
+|---|---|
+| The Red | Red algae together with their associated prokaryotes |
+| Red Dread | The period of universal exposure in section 2 |
+| Crew | The vertically transmitted editing consortium |
+| Hull | The body of a multicellular host |
+
+## Stated from general knowledge, not yet sourced
+
+- Water absorbs red light within the first metres, leaving blue and green at depth (section 4).
+- Animal visual pigments are unrelated to microbial light-driven pumps (section 5).
+
+## How this was made
+
+The claims are the author's. Claude, Anthropic's AI model, wrote the sections headed "Claude's pushback", proposed the tests marked †, and assembled this paper from the author's claims register of 20 December 2026. Every DOI linked above was confirmed in PubMed on 20 December 2026.
+
+## References
+
+- Balzer I, Hardeland R (1991). *Science* 253: 795–797. [10.1126/science.1876838](https://doi.org/10.1126/science.1876838)
+- Bengtson S, Sallstedt T, Belivanova V, Whitehouse M (2017). *PLoS Biology* 15(3): e2000735. [10.1371/journal.pbio.2000735](https://doi.org/10.1371/journal.pbio.2000735)
+- Brocks JJ et al. (2017). *Nature* 548: 578–581. [10.1038/nature23457](https://doi.org/10.1038/nature23457)
+- Brocks JJ et al. (2023). *Nature* 618: 767–773. [10.1038/s41586-023-06170-w](https://doi.org/10.1038/s41586-023-06170-w)
+- Coates MM et al. (2006). *Journal of Experimental Biology* 209: 3758–3765. [10.1242/jeb.02431](https://doi.org/10.1242/jeb.02431)
+- Douglas RH et al. (1999). *Vision Research* 39: 2817–2832. [10.1016/s0042-6989(98)00332-0](https://doi.org/10.1016/s0042-6989(98)00332-0)
+- Garm A et al. (2007). *Journal of Comparative Physiology A* 193: 547–557. [10.1007/s00359-007-0211-4](https://doi.org/10.1007/s00359-007-0211-4)
+- Hatfield BM et al. (2023). *PNAS* 120(38): e2309632120. [10.1073/pnas.2309632120](https://doi.org/10.1073/pnas.2309632120)
+- Kanaya HJ et al. (2020). *Science Advances*. [10.1126/sciadv.abb9415](https://doi.org/10.1126/sciadv.abb9415)
+- Pan R et al. (2023). *Frontiers in Psychiatry* 14: 1200350. [10.3389/fpsyt.2023.1200350](https://doi.org/10.3389/fpsyt.2023.1200350)
+- Schuergers N et al. (2016). *eLife*. [10.7554/eLife.12620](https://doi.org/10.7554/eLife.12620)
+- Tan DX et al. (2013). *Journal of Pineal Research* 54: 127–138. [10.1111/jpi.12026](https://doi.org/10.1111/jpi.12026)
+- Tebben J et al. (2015). *Scientific Reports* 5: 10803. [10.1038/srep10803](https://doi.org/10.1038/srep10803)
+- Tosches MA et al. (2014). *Cell* 159: 46–57. [10.1016/j.cell.2014.07.042](https://doi.org/10.1016/j.cell.2014.07.042)
+- Zhao J et al. (2012). *Journal of Athletic Training* 47: 673–678. [10.4085/1062-6050-47.6.08](https://doi.org/10.4085/1062-6050-47.6.08)
+- Zumberge JA, Rocher D, Love GD (2020). *Geobiology* 18(3): 326–347. [10.1111/gbi.12378](https://doi.org/10.1111/gbi.12378)

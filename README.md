@@ -1,0 +1,86 @@
+# The Red Dread
+
+**A conjecture that red algae were a universal selective pressure on animals, and that sleep originated as a bacterially signalled response to them. Untested, and an open call to test it.**
+
+Robert Donald Leonhard, J.D., LL.M.
+
+[![Status: conjecture, untested](https://img.shields.io/badge/status-conjecture%2C%20untested-f47230)](the-red-dread.md)
+[![Read the paper](https://img.shields.io/badge/paper-read%20it-257de0)](the-red-dread.md)
+[![Premise: the Ghostwriter conjecture](https://img.shields.io/badge/premise-Ghostwriter%20conjecture-8a8f98)](https://github.com/rdleonhard/ghostwriter-conjecture)
+[![Companion: The Great Tumor](https://img.shields.io/badge/companion-The%20Great%20Tumor-8a8f98)](https://github.com/rdleonhard/great-tumor)
+
+> **This is a conjecture. It has not been tested, and its author cannot test it.** It is neither proven nor disproven. It is published with the objections to it printed beside each claim.
+
+## The conjecture in plain words
+
+This is Leonhard's conjecture about red algae and animals. It starts from his [Ghostwriter conjecture](https://github.com/rdleonhard/ghostwriter-conjecture): that a body made of many eukaryotic cells cannot originate a major adaptation on its own, and that the new material is supplied by bacteria passed down with the egg.
+
+**Every animal lineage has been exposed to toxic red algae, and adapted to them or went extinct.** Leonhard calls that period the Red Dread. Many early animal innovations, on this conjecture, are responses to it.
+
+**One of those responses is sleep.** Bacteria inherited with the egg detected the light of the red algal spectrum and signalled the animal to stop moving and sink. Melatonin is that signal, and sleep descends from this response.
+
+## What the conjecture does not say
+
+- **It does not say any of this has been observed.** Every item is a prediction.
+- **It does not stand alone.** It depends on the Ghostwriter conjecture. It does not depend on [The Great Tumor](https://github.com/rdleonhard/great-tumor), its companion paper, and that paper does not depend on it.
+- **It does not say red light makes people sleepy.** The two human trials cited in the paper point in different directions, and the test below is on a jellyfish.
+
+## The claims
+
+| | Claim | What is lacking or counts against it so far |
+|---|---|---|
+| 1 | Every animal lineage was exposed to toxic red algae and adapted or went extinct | As written, no result in the rock record could show it false |
+| 2 | Red algal toxin release is induced by active animals | Not yet tested; a simple experiment |
+| 3 | Sleep originated as a bacterially signalled response to red algal light | Nightfall alone could explain a universal night signal |
+| 4 | Red algal pigments record an origin beneath organisms that absorbed red light | Absorption of red light by water is the standard explanation |
+| 5 | Colour discrimination originated in prokaryotes; red came first in animals | Not yet tested against the gene tree of animal visual pigments |
+| 6 | Red algal dominance contributed to glaciation, which ended it | Held loosely; timing fits for red algae, cause is not shown |
+
+Sources, and a list of the statements that still lack one, are in [the paper](the-red-dread.md).
+
+## The test that can be run now
+
+Claim 3 names a result that would count against it.
+
+1. Measure the spectrum of light beneath a red seaweed in bright light.
+2. Expose a box jellyfish to that spectrum. Its eyes carry a single visual pigment peaking near 500 nm and it is colour-blind, so a response to red cannot come from its eyes.
+3. Repeat with animals raised germ-free, and again with their bacteria restored.
+
+**Supports the claim:** the animals go still under that light, the response is lost in germ-free animals, and it returns when the bacteria are restored.
+
+**Counts against it:** no response, or a response that persists in germ-free animals.
+
+Even a positive result would show only that bacteria mediate a red-light response in one living animal today. It would not show that sleep began that way.
+
+## How the paper is laid out
+
+Each section has three parts: **Leonhard's view**, then **Claude's pushback**, then **Leonhard's response**. The pushback is written by Claude, Anthropic's AI model, and signed as such. The responses are not yet written and will be added with their dates. An objection not yet answered is not one that has been conceded.
+
+## How to help
+
+- **Run the red-light test**, or say why it cannot work as designed.
+- **Run the induced-release test** in claim 2: measure what a red seaweed releases with and without an active animal beneath it.
+- **Name an innovation.** Claim 1 needs a named trait, in a named animal lineage, with a result that would show it is not a response to red algae.
+- **Object.** Open an issue. Objections are published.
+
+## What is in this repository
+
+```
+the-red-dread.md       the paper: each claim, the pushback, and the author's response
+README.md              this page
+CITATION.cff           citation metadata
+```
+
+The premise is argued in a separate repository: [rdleonhard/ghostwriter-conjecture](https://github.com/rdleonhard/ghostwriter-conjecture). The claims were first put on the record there on 20 December 2026, in the [claims register](https://github.com/rdleonhard/ghostwriter-conjecture/blob/main/journal/2026-12-20-claims-register.md).
+
+## How this was made
+
+The conjecture and every claim in it are the author's. Claude (Anthropic) wrote the sections headed "Claude's pushback", proposed the tests marked † in the paper, checked the citations against PubMed, and assembled the paper from the author's claims register under his direction, which is why it appears in the commit history.
+
+## Cite
+
+Leonhard, R. D. (2026). *The Red Dread: a conjecture that red algae were a universal selective pressure on animals, and that sleep originated as a bacterially signalled response to them.* Working draft, 20 December 2026. https://github.com/rdleonhard/red-dread
+
+## Author
+
+Robert Donald Leonhard, J.D., LL.M.

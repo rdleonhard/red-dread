@@ -162,9 +162,13 @@ Neither background paper bears on what came first. The cyanobacterium senses the
 
 *Added later on 20 December 2026, in my own words, on how the period ended for animals:* "Regardless, the Red Dread ended somehow due to an innovation. Probably a fish's skeletal structure? Are the guts protecting the crew from the Dread? Are the fish able to just avoid it all together? Can it charge upward through the Algae easily now?" These are open questions. I have not settled on one.
 
+*Added later still on 20 December 2026, in my own words:* "The Dread gets contained in the non iced areas, then spreads again, then contracts during the second ice. The fish comes out as built to survive the dread. Prediction: its prime mission is protecting the crew, so that it will appear designed to protect it. The dread might be another reason to invent death, where the hull is infected, so the escape eggs must be launched. Sex could also be invented during this time, where the male ventures first, and the female trails behind. The crew must survive. Something causes the Red supply to shrink or not grow as fast as its native microbes, who make the desperate decision to betray it and eat it. Red Team wouldn't eat its own colony unless things were already desperate. What made it desperate?"
+
 *Background, added the same day. This summary is Claude's.*
 
 - **On living reefs, what stops the harm is being eaten.** In the study of seaweeds that kill coral tissue on contact, the seaweeds "were rapidly consumed when placed on a Pacific reef protected from fishing", and the authors conclude that "herbivory will suppress seaweeds and lower frequency of allelopathic damage to corals" (Rasher & Hay 2010, cited in section 3).
+- **A living red alga is eaten by its own bacteria when its chemistry fails.** The red seaweed *Delisea pulchra* "utilizes a chemical defence - furanones - to inhibit colonization and infection" by a bacterium that otherwise "formed biofilms, invaded and bleached" it. The disease appears in summer, "when ocean temperatures are at their peak and the chemical defences of the alga are reduced" ([Case et al. 2011](https://doi.org/10.1111/j.1462-2920.2010.02356.x)). The furanones work by jamming the signals bacteria use to coordinate ([Manefield et al. 1999](https://doi.org/10.1099/13500872-145-2-283)).
+- **Sex is older than this period.** A survey of the genes for cell and nuclear fusion across eukaryotes concludes that sex was "already present in the last eukaryotic common ancestor" ([Speijer, Lukeš & Eliáš 2015](https://doi.org/10.1073/pnas.1501725112)).
 - **Gut bacteria have acquired the genes to digest red algae.** Enzymes that break down porphyran, a sugar "from marine red algae of the genus *Porphyra*", were "transferred to the gut bacterium *Bacteroides plebeius*" from marine bacteria, and are frequent in people who eat seaweed ([Hehemann et al. 2010](https://doi.org/10.1038/nature08937)).
 
 ### Claude's pushback
@@ -172,6 +176,10 @@ Neither background paper bears on what came first. The cyanobacterium senses the
 The one study cited here on timing has the order reversed for algae as a whole: it places their rise between the two great glaciations, 659 to 645 million years ago, and attributes it to nutrients released as the first one ended ([Brocks et al. 2017](https://doi.org/10.1038/nature23457)). On that reading ice came first and helped the algae, where this claim has algae first and ice ending them. For red algae specifically the order the author needs is available: the same group later placed their proliferation by about 800 million years ago, before the first glaciation ([Brocks et al. 2023](https://doi.org/10.1038/s41586-023-06170-w)). Neither paper shows that the algae caused the ice or that the ice ended them. Since the author holds this claim loosely and nothing else in the paper rests on it, it could be dropped without loss.
 
 *Added later on 20 December 2026, on the author's four candidates.* The one with published support is the gut: where seaweeds harm animals today, grazing is what holds them back, and the genes for digesting red algae sit in gut bacteria and came from bacteria outside. That is a case of resident bacteria turning the hazard into food, which is the kind of innovation the author's premise calls for. It is a recent case in humans and says nothing about when such a thing first happened. The skeleton is the weakest of the four: the harm described in section 3 is done by compounds on contact with soft tissue, which bone does not cover, and the first fish, about 520 million years ago on the usual dating, come more than 100 million years after the glaciations that this section says ended red algal dominance. I state the date of the first fish from general knowledge. If fish ended the period, it lasted well past the ice, and section 6 then gives two endings that need to be told apart: the end of the algae's dominance, and the end of the animals' exposure.
+
+*Added later still on 20 December 2026.* On the author's question, what made the algae's own bacteria turn on it: the one living case I can cite says the alga's chemical defence dropped first, and that heat was what dropped it. On the author's timeline the nearest equivalent is the warming at the end of each glaciation, which I offer as a suggestion and have not sourced. The living case is one species on one coast, and its trigger is warmth, not ice.
+
+Two of the new claims need narrowing before they can be tested. Sex cannot have been invented in this period if it was present in the first eukaryotes; what could be new is separate sexes, or the sexes behaving differently, and the claim should say which. And "will appear designed to protect the crew" cannot fail as worded, since any feature of a fish can be read that way afterwards. It becomes a test if it names a feature in advance that protects the inherited bacteria at a cost to the fish itself.
 
 ### Leonhard's response
 
@@ -235,6 +243,7 @@ I use these terms in my own notes. I record them here with the date, 20 December
 - That sea water absorbs red light within the first few metres (section 5).
 - That food in the sea is made in the sunlit surface layer (section 3).
 - That the first fish date to about 520 million years ago (section 6).
+- That the end of each Cryogenian glaciation was a time of rapid warming (section 6).
 
 ## How this was made
 
@@ -246,6 +255,7 @@ The claims are the author's. Claude, Anthropic's AI model, wrote the sections he
 - Bengtson S, Sallstedt T, Belivanova V, Whitehouse M (2017). *PLoS Biology* 15(3): e2000735. [10.1371/journal.pbio.2000735](https://doi.org/10.1371/journal.pbio.2000735)
 - Brocks JJ et al. (2017). *Nature* 548: 578–581. [10.1038/nature23457](https://doi.org/10.1038/nature23457)
 - Brocks JJ et al. (2023). *Nature* 618: 767–773. [10.1038/s41586-023-06170-w](https://doi.org/10.1038/s41586-023-06170-w)
+- Case RJ et al. (2011). *Environmental Microbiology* 13(2): 529–537. [10.1111/j.1462-2920.2010.02356.x](https://doi.org/10.1111/j.1462-2920.2010.02356.x)
 - Coates MM et al. (2006). *Journal of Experimental Biology* 209: 3758–3765. [10.1242/jeb.02431](https://doi.org/10.1242/jeb.02431)
 - Douglas RH et al. (1999). *Vision Research* 39: 2817–2832. [10.1016/s0042-6989(98)00332-0](https://doi.org/10.1016/s0042-6989(98)00332-0)
 - Freese JM, Lane CE (2017). *Molecular and Biochemical Parasitology* 214: 105–111. [10.1016/j.molbiopara.2017.04.006](https://doi.org/10.1016/j.molbiopara.2017.04.006)
@@ -255,10 +265,12 @@ The claims are the author's. Claude, Anthropic's AI model, wrote the sections he
 - Hatfield BM et al. (2023). *PNAS* 120(38): e2309632120. [10.1073/pnas.2309632120](https://doi.org/10.1073/pnas.2309632120)
 - Hehemann JH et al. (2010). *Nature* 464: 908–912. [10.1038/nature08937](https://doi.org/10.1038/nature08937)
 - Kanaya HJ et al. (2020). *Science Advances*. [10.1126/sciadv.abb9415](https://doi.org/10.1126/sciadv.abb9415)
+- Manefield M et al. (1999). *Microbiology* 145: 283–291. [10.1099/13500872-145-2-283](https://doi.org/10.1099/13500872-145-2-283)
 - Nath RD et al. (2017). *Current Biology* 27(19): 2984–2990. [10.1016/j.cub.2017.08.014](https://doi.org/10.1016/j.cub.2017.08.014)
 - Pan R et al. (2023). *Frontiers in Psychiatry* 14: 1200350. [10.3389/fpsyt.2023.1200350](https://doi.org/10.3389/fpsyt.2023.1200350)
 - Rasher DB, Hay ME (2010). *PNAS* 107(21): 9683–9688. [10.1073/pnas.0912095107](https://doi.org/10.1073/pnas.0912095107)
 - Schuergers N et al. (2016). *eLife*. [10.7554/eLife.12620](https://doi.org/10.7554/eLife.12620)
+- Speijer D, Lukeš J, Eliáš M (2015). *PNAS* 112(29): 8827–8834. [10.1073/pnas.1501725112](https://doi.org/10.1073/pnas.1501725112)
 - Tan DX et al. (2013). *Journal of Pineal Research* 54: 127–138. [10.1111/jpi.12026](https://doi.org/10.1111/jpi.12026)
 - Tebben J et al. (2015). *Scientific Reports* 5: 10803. [10.1038/srep10803](https://doi.org/10.1038/srep10803)
 - Tosches MA et al. (2014). *Cell* 159: 46–57. [10.1016/j.cell.2014.07.042](https://doi.org/10.1016/j.cell.2014.07.042)

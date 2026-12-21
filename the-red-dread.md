@@ -90,11 +90,23 @@ Two points on timing, one each way. The disagreement the author lists against hi
 - **In living reefs, contact is enough.** When grazers were kept away, "approximately 40 to 70% of common seaweeds cause bleaching and death of coral tissue when in direct contact". The damage "was limited to areas of direct contact", and the authors conclude the compounds are "lipid-soluble metabolites transferred via direct contact" ([Rasher & Hay 2010](https://doi.org/10.1073/pnas.0912095107)). Corals are relatives of jellyfish. The study covers seaweeds of several kinds, not red algae alone.
 - **A red alga does step up its chemistry on a signal, and the signal is chemical.** One red seaweed, given fragments of its own cell-wall sugar, increased its output of bromine compounds "by a factor of eight" ([Weinberger et al. 2007](https://doi.org/10.1093/jxb/erm303)). Fragments of the wall are what an alga would meet when something is digesting it. The response described is against microbes.
 
+*Added later on 20 December 2026, in my own words:* "Yeah, so maybe the jelly hull get devastated on first contact, but the real damage happens if the colony get hurt. This is the pressure leading to sleep. You hit something, you sleep, all cells now. Sink. Figure out what happened but don't move because that sends chemicals, which kills the crew. Then, yeah, the innovation becomes avoiding the first hit altogether. Then, when we see [red], we sleep. Up until scammer use that color to trick prey into laying still. Then the strong color signal becomes costly."
+
+*And on why the animals were near the surface at all, the same day:* "I imagine as the famine happened, the colonies would need to upend themselves to survive. Why would they go to the surface? Is that where the food is? Is that why there's a bottleneck where sleep becomes a universal adaptation?" I leave open whether a captured light-harvesting partner served as both an eye and a source of food.
+
+*Background, added the same day. This summary is Claude's.*
+
+- **A jellyfish sleeps.** The upside-down jellyfish *Cassiopea* shows "behavioral quiescence at night that is rapidly reversible", is slower to respond while in it, and is less active the next day when deprived of it. The authors conclude that sleep arose "prior to the emergence of a centralized nervous system" ([Nath et al. 2017](https://doi.org/10.1016/j.cub.2017.08.014)).
+- **Stop and sink is a published reading of melatonin.** In the larvae of a marine worm, melatonin released at night lengthens the pauses of the swimming cilia, and the authors propose it serves "to adjust the vertical position of zooplankton in response to ambient light" (Tosches et al. 2014, cited above).
+- **A relative of the jellyfish uses red as a lure.** A deep-sea siphonophore "twitches glowing lures to attract fish", and the lures hold "red fluorescent material". The authors conclude that "long-wavelength light plays a greater role in marine interactions than previously suspected" ([Haddock et al. 2005](https://doi.org/10.1126/science.1110441)).
+
 ### Claude's pushback
 
 This is the strongest section, because it names a result that would count against it. Three limits on what a positive result would show. It would show that microbes mediate a red-light response in one living animal today, not that sleep began that way. Germ-free animals are often unwell in ways that change behaviour, so the restored-microbiota arm carries the whole comparison and needs a control in which unrelated bacteria are returned. And the published proposal for where melatonin synthesis came from traces it to the ancestors of mitochondria and chloroplasts ([Tan et al. 2013](https://doi.org/10.1111/jpi.12026)), which Leonhard has ruled do not count as the editor; the claim here needs a later, separate bacterial source.
 
 *Added 20 December 2026.* On the published evidence the alga does not need to release anything when touched: the compounds sit on its surface. The whole cost of a false alarm then falls on the animal, which is the author's point about starvation, and it is a reason to expect pressure for a warning that works before contact. Both papers describe living organisms. Neither shows what red algae did 800 million years ago.
+
+*Added later on 20 December 2026.* The sunlit surface layer is where food is made in the sea, so an animal that eats has reason to be there; I state that from general knowledge. If every lineage of the Jelly Trees fed in that layer, and red algae later came to dominate it, the exposure would be universal for an ordinary reason, and that would supply what section 2 needs. Two limits. The famine the author points to is about 2.02 billion years old and the rise of red algae about 0.8 billion, so the move to the surface and the hazard met there are 1.2 billion years apart on his own dates; the account needs the animals to have stayed in the surface layer throughout. And the red lure attracts prey toward the animal. It is not a case of prey being made to lie still.
 
 ### Leonhard's response
 
@@ -212,6 +224,7 @@ I use these terms in my own notes. I record them here with the date, 20 December
 - Animal visual pigments are unrelated to microbial light-driven pumps (section 5).
 - That reef mineral is laid down by living corals and coralline red algae, and that today's reef-building corals are geologically young (section 7).
 - That sea water absorbs red light within the first few metres (section 5).
+- That food in the sea is made in the sunlit surface layer (section 3).
 
 ## How this was made
 
@@ -228,8 +241,10 @@ The claims are the author's. Claude, Anthropic's AI model, wrote the sections he
 - Freese JM, Lane CE (2017). *Molecular and Biochemical Parasitology* 214: 105–111. [10.1016/j.molbiopara.2017.04.006](https://doi.org/10.1016/j.molbiopara.2017.04.006)
 - Garm A et al. (2007). *Journal of Comparative Physiology A* 193: 547–557. [10.1007/s00359-007-0211-4](https://doi.org/10.1007/s00359-007-0211-4)
 - Gavelis GS et al. (2015). *Nature* 523: 204–207. [10.1038/nature14593](https://doi.org/10.1038/nature14593)
+- Haddock SHD, Dunn CW, Pugh PR, Schnitzler CE (2005). *Science* 309(5732): 263. [10.1126/science.1110441](https://doi.org/10.1126/science.1110441)
 - Hatfield BM et al. (2023). *PNAS* 120(38): e2309632120. [10.1073/pnas.2309632120](https://doi.org/10.1073/pnas.2309632120)
 - Kanaya HJ et al. (2020). *Science Advances*. [10.1126/sciadv.abb9415](https://doi.org/10.1126/sciadv.abb9415)
+- Nath RD et al. (2017). *Current Biology* 27(19): 2984–2990. [10.1016/j.cub.2017.08.014](https://doi.org/10.1016/j.cub.2017.08.014)
 - Pan R et al. (2023). *Frontiers in Psychiatry* 14: 1200350. [10.3389/fpsyt.2023.1200350](https://doi.org/10.3389/fpsyt.2023.1200350)
 - Rasher DB, Hay ME (2010). *PNAS* 107(21): 9683–9688. [10.1073/pnas.0912095107](https://doi.org/10.1073/pnas.0912095107)
 - Schuergers N et al. (2016). *eLife*. [10.7554/eLife.12620](https://doi.org/10.7554/eLife.12620)

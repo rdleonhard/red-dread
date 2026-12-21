@@ -160,9 +160,18 @@ Neither background paper bears on what came first. The cyanobacterium senses the
 
 **Red algal dominance contributed to glaciation, and glaciation ended that dominance.** I hold this one loosely. The geology is not my subject.
 
+*Added later on 20 December 2026, in my own words, on how the period ended for animals:* "Regardless, the Red Dread ended somehow due to an innovation. Probably a fish's skeletal structure? Are the guts protecting the crew from the Dread? Are the fish able to just avoid it all together? Can it charge upward through the Algae easily now?" These are open questions. I have not settled on one.
+
+*Background, added the same day. This summary is Claude's.*
+
+- **On living reefs, what stops the harm is being eaten.** In the study of seaweeds that kill coral tissue on contact, the seaweeds "were rapidly consumed when placed on a Pacific reef protected from fishing", and the authors conclude that "herbivory will suppress seaweeds and lower frequency of allelopathic damage to corals" (Rasher & Hay 2010, cited in section 3).
+- **Gut bacteria have acquired the genes to digest red algae.** Enzymes that break down porphyran, a sugar "from marine red algae of the genus *Porphyra*", were "transferred to the gut bacterium *Bacteroides plebeius*" from marine bacteria, and are frequent in people who eat seaweed ([Hehemann et al. 2010](https://doi.org/10.1038/nature08937)).
+
 ### Claude's pushback
 
 The one study cited here on timing has the order reversed for algae as a whole: it places their rise between the two great glaciations, 659 to 645 million years ago, and attributes it to nutrients released as the first one ended ([Brocks et al. 2017](https://doi.org/10.1038/nature23457)). On that reading ice came first and helped the algae, where this claim has algae first and ice ending them. For red algae specifically the order the author needs is available: the same group later placed their proliferation by about 800 million years ago, before the first glaciation ([Brocks et al. 2023](https://doi.org/10.1038/s41586-023-06170-w)). Neither paper shows that the algae caused the ice or that the ice ended them. Since the author holds this claim loosely and nothing else in the paper rests on it, it could be dropped without loss.
+
+*Added later on 20 December 2026, on the author's four candidates.* The one with published support is the gut: where seaweeds harm animals today, grazing is what holds them back, and the genes for digesting red algae sit in gut bacteria and came from bacteria outside. That is a case of resident bacteria turning the hazard into food, which is the kind of innovation the author's premise calls for. It is a recent case in humans and says nothing about when such a thing first happened. The skeleton is the weakest of the four: the harm described in section 3 is done by compounds on contact with soft tissue, which bone does not cover, and the first fish, about 520 million years ago on the usual dating, come more than 100 million years after the glaciations that this section says ended red algal dominance. I state the date of the first fish from general knowledge. If fish ended the period, it lasted well past the ice, and section 6 then gives two endings that need to be told apart: the end of the algae's dominance, and the end of the animals' exposure.
 
 ### Leonhard's response
 
@@ -225,6 +234,7 @@ I use these terms in my own notes. I record them here with the date, 20 December
 - That reef mineral is laid down by living corals and coralline red algae, and that today's reef-building corals are geologically young (section 7).
 - That sea water absorbs red light within the first few metres (section 5).
 - That food in the sea is made in the sunlit surface layer (section 3).
+- That the first fish date to about 520 million years ago (section 6).
 
 ## How this was made
 
@@ -243,6 +253,7 @@ The claims are the author's. Claude, Anthropic's AI model, wrote the sections he
 - Gavelis GS et al. (2015). *Nature* 523: 204–207. [10.1038/nature14593](https://doi.org/10.1038/nature14593)
 - Haddock SHD, Dunn CW, Pugh PR, Schnitzler CE (2005). *Science* 309(5732): 263. [10.1126/science.1110441](https://doi.org/10.1126/science.1110441)
 - Hatfield BM et al. (2023). *PNAS* 120(38): e2309632120. [10.1073/pnas.2309632120](https://doi.org/10.1073/pnas.2309632120)
+- Hehemann JH et al. (2010). *Nature* 464: 908–912. [10.1038/nature08937](https://doi.org/10.1038/nature08937)
 - Kanaya HJ et al. (2020). *Science Advances*. [10.1126/sciadv.abb9415](https://doi.org/10.1126/sciadv.abb9415)
 - Nath RD et al. (2017). *Current Biology* 27(19): 2984–2990. [10.1016/j.cub.2017.08.014](https://doi.org/10.1016/j.cub.2017.08.014)
 - Pan R et al. (2023). *Frontiers in Psychiatry* 14: 1200350. [10.3389/fpsyt.2023.1200350](https://doi.org/10.3389/fpsyt.2023.1200350)

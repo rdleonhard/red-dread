@@ -166,6 +166,8 @@ Neither background paper bears on what came first. The cyanobacterium senses the
 
 *Added later still on 20 December 2026, in my own words, on what ended it:* "With our view, the substrate holds its bacteria in check because the crew, the inherited one, designed it that way. What we actually might've seen is the first designed virus that killed the crew. This might've been the innovation that finally ended the Red Dread: the Red Crew getting decimated, leading to the algae being crew-less, then devoured by the non-inherited microbiome. ... If a bacteria learned how to edit a phage at this point, we'd have our contender for the next era."
 
+*Added 21 December 2026, in my own words:* "Yeah, I mean the Red Crew could be the first casualty from the editor. This is what I'm talking about in terms of seriousness of the Red Dread. It was really bad. It may have led to the extermination of the Red Crew, total. That may have been when ended it's terror and reduced it to an additive in the food. It would also explain the reaction some people have to carrageenan. Like microbes that straight up freak out and go to war in the presence of red algae. True that viruses need not be new or designed, but if an arrow is fired and it so happens to hit the king, we could probably conclude that the king was the target. If the virus seemed to target the king, then I think we can conclude that it was the target. Not the other bacteria or anything, but the crew of the most horrifying ship to have ever lived. The GWC needs a powerful reason for a Pro to develop such an odd specialty. Killing the Red Dread seems to fit that role. 96 [million] years before the Cambrian, so it's going to give us some time here. I assume an explosion in phages, leading to lineages dying, hulls becoming husks, and the advent of the immune response. While this is happening, the editor's own colony is doing well, cleaning up the competition. What's the editor's colony during this period? Who are the suspects?"
+
 *Background, added the same day. This summary is Claude's.*
 
 - **On living reefs, what stops the harm is being eaten.** In the study of seaweeds that kill coral tissue on contact, the seaweeds "were rapidly consumed when placed on a Pacific reef protected from fishing", and the authors conclude that "herbivory will suppress seaweeds and lower frequency of allelopathic damage to corals" (Rasher & Hay 2010, cited in section 3).
@@ -187,6 +189,13 @@ The one study cited here on timing has the order reversed for algae as a whole: 
 
 Two of the new claims need narrowing before they can be tested. Sex cannot have been invented in this period if it was present in the first eukaryotes; what could be new is separate sexes, or the sexes behaving differently, and the claim should say which. And "will appear designed to protect the crew" cannot fail as worded, since any feature of a fish can be read that way afterwards. It becomes a test if it names a feature in advance that protects the inherited bacteria at a cost to the fish itself.
 
+*Candidates, 21 December 2026. Listed by Claude at the author's request, from what living bacteria are published to do. None is shown to have done anything 600 million years ago, and every group named is older than the period.*
+
+- ***Pseudoalteromonas*.** One species is the source of an enzyme that breaks down carrageenan, a sugar "found in the cell walls of red seaweeds" ([Guibet et al. 2007](https://doi.org/10.1042/BJ20061359)). Another fires the virus-tail injectors that make tubeworm larvae transform (Ericson et al. 2019, above). The same genus eats red algae and uses a tamed virus on animals.
+- **The marine relatives of gut *Bacteroides*.** A marine member of this group digests the wall sugars of red algae, and its genes for doing so have passed to *Bacteroides* in the human gut (Hehemann et al. 2010, above). In guinea pigs the gut inflammation that carrageenan causes is made worse by *Bacteroides vulgatus*, through proteins on the bacterium's surface ([Breeling et al. 1988](https://doi.org/10.1128/iai.56.7.1754-1759.1988)). This is the published result nearest to the author's remark about carrageenan.
+- **The group that includes *Ruegeria*.** A *Ruegeria* is the bacterium that invades and bleaches the red alga in section 6 (Case et al. 2011, above). Virus-like particles that bacteria make from tamed viruses, and use to pass their own genes around, are known "in a wide range of prokaryotes" ([Lang, Zhaxybayeva & Beatty 2012](https://doi.org/10.1038/nrmicro2802)); that *Ruegeria*'s relatives are among the best-known makers of them I state from general knowledge.
+- **The bacteria living in sponges, with their viruses.** Viruses of sponge bacteria carry a protein that "modulates the eukaryotic host immune response against bacteria", and the authors predict that it serves "to facilitate coexistence in the tripartite interplay between phages, symbionts, and sponges" ([Jahn et al. 2019](https://doi.org/10.1016/j.chom.2019.08.019)). This is a crew whose virus works for it, in one of the oldest animal groups.
+
 **Tests for the virus account†.** *Proposed by Claude from the author's statement above.*
 
 1. *The crew makes the defence.* Grow a chemically defended red alga without its inherited bacteria. *Prediction:* it stops making its defence compounds. *Counts against it:* it makes them as before.
@@ -194,6 +203,7 @@ Two of the new claims need narrowing before they can be tested. Sex cannot have 
 3. *The scar.* The inherited bacteria of living red algae should show a past collapse in numbers near the end of the glaciations, and carry more defences against viruses than their free-living relatives. *Counts against it:* neither.
 4. *The rocks.* Where green algae replace red in the record, 659 to 645 million years ago ([Brocks et al. 2017](https://doi.org/10.1038/nature23457)), bacterial markers should rise against red algal markers before the green algal markers rise. *Counts against it:* a direct replacement with no bacterial interval.
 5. *The next era.* The virus-derived injection systems that bacteria aim at animal cells should date to after the glaciations and before the Cambrian, about 635 to 539 million years ago. *Counts against it:* they are far older than animals.
+6. *No crew left.* Added 21 December 2026, from the author's statement that the Red Crew was exterminated. Living red algae should have no bacteria passed from parent to offspring, only bacteria picked up from the water. *Counts against it:* an inherited bacterium found in red algae. If this holds, tests 1 and 3 cannot be run as written, since they assume such a crew survives.
 
 *Added later still on 20 December 2026.* Viruses of bacteria are generally held to be about as old as bacteria, which I state from general knowledge, so the virus in this account is not the first of its kind. Two published routes are open to the author and they differ. In one, a rival bacterium releases a virus as a weapon. In the other, nobody designs anything: heat wakes a dormant virus the crew already carries. The second fits the warming at the end of a glaciation and needs no new invention. From the end of the second glaciation to the start of the Cambrian is about 96 million years on the usual dates, which I also state from general knowledge.
 
@@ -263,6 +273,7 @@ I use these terms in my own notes. I record them here with the date, 20 December
 - That the first fish date to about 520 million years ago (section 6).
 - That the end of each Cryogenian glaciation was a time of rapid warming (section 6).
 - That viruses of bacteria are about as old as bacteria, and that the second Cryogenian glaciation ended about 635 million years ago and the Cambrian began about 539 million years ago (section 6).
+- That the relatives of *Ruegeria* are well-known makers of virus-like gene transfer particles, and that sponges are among the oldest animal groups (section 6).
 
 ## How this was made
 
@@ -273,6 +284,7 @@ The claims are the author's. Claude, Anthropic's AI model, wrote the sections he
 - Balzer I, Hardeland R (1991). *Science* 253: 795–797. [10.1126/science.1876838](https://doi.org/10.1126/science.1876838)
 - Bengtson S, Sallstedt T, Belivanova V, Whitehouse M (2017). *PLoS Biology* 15(3): e2000735. [10.1371/journal.pbio.2000735](https://doi.org/10.1371/journal.pbio.2000735)
 - Bordenstein SR, Bordenstein SR (2011). *PLoS ONE* 6(12): e29106. [10.1371/journal.pone.0029106](https://doi.org/10.1371/journal.pone.0029106)
+- Breeling JL, Onderdonk AB, Cisneros RL, Kasper DL (1988). *Infection and Immunity* 56(7): 1754–1759. [10.1128/iai.56.7.1754-1759.1988](https://doi.org/10.1128/iai.56.7.1754-1759.1988)
 - Brocks JJ et al. (2017). *Nature* 548: 578–581. [10.1038/nature23457](https://doi.org/10.1038/nature23457)
 - Brocks JJ et al. (2023). *Nature* 618: 767–773. [10.1038/s41586-023-06170-w](https://doi.org/10.1038/s41586-023-06170-w)
 - Brown SP, Le Chat L, De Paepe M, Taddei F (2006). *Current Biology* 16(20): 2048–2052. [10.1016/j.cub.2006.08.089](https://doi.org/10.1016/j.cub.2006.08.089)
@@ -283,10 +295,13 @@ The claims are the author's. Claude, Anthropic's AI model, wrote the sections he
 - Freese JM, Lane CE (2017). *Molecular and Biochemical Parasitology* 214: 105–111. [10.1016/j.molbiopara.2017.04.006](https://doi.org/10.1016/j.molbiopara.2017.04.006)
 - Garm A et al. (2007). *Journal of Comparative Physiology A* 193: 547–557. [10.1007/s00359-007-0211-4](https://doi.org/10.1007/s00359-007-0211-4)
 - Gavelis GS et al. (2015). *Nature* 523: 204–207. [10.1038/nature14593](https://doi.org/10.1038/nature14593)
+- Guibet M, Colin S, Barbeyron T, Genicot S, Kloareg B (2007). *Biochemical Journal* 404: 105–114. [10.1042/BJ20061359](https://doi.org/10.1042/BJ20061359)
 - Haddock SHD, Dunn CW, Pugh PR, Schnitzler CE (2005). *Science* 309(5732): 263. [10.1126/science.1110441](https://doi.org/10.1126/science.1110441)
 - Hatfield BM et al. (2023). *PNAS* 120(38): e2309632120. [10.1073/pnas.2309632120](https://doi.org/10.1073/pnas.2309632120)
 - Hehemann JH et al. (2010). *Nature* 464: 908–912. [10.1038/nature08937](https://doi.org/10.1038/nature08937)
+- Jahn MT et al. (2019). *Cell Host & Microbe* 26: 542–550. [10.1016/j.chom.2019.08.019](https://doi.org/10.1016/j.chom.2019.08.019)
 - Kanaya HJ et al. (2020). *Science Advances*. [10.1126/sciadv.abb9415](https://doi.org/10.1126/sciadv.abb9415)
+- Lang AS, Zhaxybayeva O, Beatty JT (2012). *Nature Reviews Microbiology* 10: 472–482. [10.1038/nrmicro2802](https://doi.org/10.1038/nrmicro2802)
 - Manefield M et al. (1999). *Microbiology* 145: 283–291. [10.1099/13500872-145-2-283](https://doi.org/10.1099/13500872-145-2-283)
 - Nath RD et al. (2017). *Current Biology* 27(19): 2984–2990. [10.1016/j.cub.2017.08.014](https://doi.org/10.1016/j.cub.2017.08.014)
 - Pan R et al. (2023). *Frontiers in Psychiatry* 14: 1200350. [10.3389/fpsyt.2023.1200350](https://doi.org/10.3389/fpsyt.2023.1200350)

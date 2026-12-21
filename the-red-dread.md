@@ -236,6 +236,14 @@ So the enzymes have no measured date, and on these figures carrageenan itself ma
 - **The purple dye of antiquity comes from a different mollusc, and it is a bromine compound.** Tyrian purple is taken from the glands of murex snails, and its colouring components include "6,6'-dibromoindigotin" ([Vasileiadou, Karapanagiotis & Zotou 2016](https://doi.org/10.1016/j.chroma.2016.04.046)). How the snail makes it "is not currently known". Bacteria cultured from the dye gland of one such snail carry a bromine-handling enzyme and can make the dye's brominated precursor, which "supports a potential role for symbiotic *Bacillus* spp. in the biosynthesis of Tyrian purple" ([Ngangbam et al. 2019](https://doi.org/10.3390/md17050264)).
 - **The first fossils of sea hares: no date found.** Sea slugs as a group have "a poor fossil record" because their shells are reduced or lost, and a molecular clock places the change from snails to slugs in the Paleozoic ([Medina et al. 2011](https://doi.org/10.1016/j.margen.2010.12.006)).
 
+*Added 21 December 2026, the author, in his own words, on what came out of the period:* "Yeah, I mean it'd be interesting if The Red Dread, and this was kind of my question, led to the rise of mollusc. I'd imagine a jelly just getting really good at withstanding the dread, processing whatever comes out of it, using it, feeding on it, living on it. Becoming a target itself by predators, shelling up, eventually bringing the shell inwards to become vertebras? Is that how it happened? As always, the goal of complex life evolution is the selfish crew."
+
+*Claude's answer, the same day, from published work.*
+
+- **A mollusc-like grazer with a gut does appear in the window.** The mollusc-like *Kimberella* is older than "555.3 +/- 0.3 million years" ([Martin et al. 2000](https://doi.org/10.1126/science.288.5467.841)), which is between the end of the glaciations and the Cambrian. Molecules preserved in its gut show that it "possessed a gut and shared a diet of green algae and bacteria", with gut chemistry "already comparable to extant invertebrates" ([Bobrovskiy et al. 2022](https://doi.org/10.1016/j.cub.2022.10.051)). The diet found is green algae, not red.
+- **The first fish had no shell to bring inward.** The earliest fish are described as "un-skeletonized jawless vertebrates", with "a notochord" and "a pair of prominent camera-type eyes" ([Conway Morris & Caron 2014](https://doi.org/10.1038/nature13414)). The backbone forms around that notochord.
+- **Molluscs and vertebrates are separate lines.** On the standard family tree the two descend from a common worm-like ancestor and neither descends from the other, which I state from general knowledge. Shells have been brought inside the body within the molluscs, in cuttlefish, squid and sea hares, and that line leads to squid, not to fish.
+
 **Tests for the virus account†.** *Proposed by Claude from the author's statement above.*
 
 1. *The crew makes the defence.* Grow a chemically defended red alga without its inherited bacteria. *Prediction:* it stops making its defence compounds. *Counts against it:* it makes them as before.
@@ -316,6 +324,7 @@ I use these terms in my own notes. I record them here with the date, 20 December
 - That the relatives of *Ruegeria* are well-known makers of virus-like gene transfer particles, and that sponges are among the oldest animal groups (section 6).
 - That carrageenan is made only by seaweeds of one subclass of red algae (section 6).
 - That laminarin-type sugars are made by many eukaryotes (section 6).
+- That molluscs and vertebrates descend separately from a common ancestor, and that cuttlefish, squid and sea hares carry their shells inside the body (section 6).
 
 ## How this was made
 
@@ -328,6 +337,7 @@ The claims are the author's. Claude, Anthropic's AI model, wrote the sections he
 - Balzer I, Hardeland R (1991). *Science* 253: 795–797. [10.1126/science.1876838](https://doi.org/10.1126/science.1876838)
 - Barbeyron T, Gerard A, Potin P, Henrissat B, Kloareg B (1998). *Molecular Biology and Evolution* 15(5): 528–537. [10.1093/oxfordjournals.molbev.a025952](https://doi.org/10.1093/oxfordjournals.molbev.a025952)
 - Bengtson S, Sallstedt T, Belivanova V, Whitehouse M (2017). *PLoS Biology* 15(3): e2000735. [10.1371/journal.pbio.2000735](https://doi.org/10.1371/journal.pbio.2000735)
+- Bobrovskiy I, Nagovitsyn A, Hope JM, Luzhnaya E, Brocks JJ (2022). *Current Biology* 32: 5382–5389. [10.1016/j.cub.2022.10.051](https://doi.org/10.1016/j.cub.2022.10.051)
 - Bordenstein SR, Bordenstein SR (2011). *PLoS ONE* 6(12): e29106. [10.1371/journal.pone.0029106](https://doi.org/10.1371/journal.pone.0029106)
 - Breeling JL, Onderdonk AB, Cisneros RL, Kasper DL (1988). *Infection and Immunity* 56(7): 1754–1759. [10.1128/iai.56.7.1754-1759.1988](https://doi.org/10.1128/iai.56.7.1754-1759.1988)
 - Brocks JJ et al. (2017). *Nature* 548: 578–581. [10.1038/nature23457](https://doi.org/10.1038/nature23457)
@@ -335,6 +345,7 @@ The claims are the author's. Claude, Anthropic's AI model, wrote the sections he
 - Brown SP, Le Chat L, De Paepe M, Taddei F (2006). *Current Biology* 16(20): 2048–2052. [10.1016/j.cub.2006.08.089](https://doi.org/10.1016/j.cub.2006.08.089)
 - Case RJ et al. (2011). *Environmental Microbiology* 13(2): 529–537. [10.1111/j.1462-2920.2010.02356.x](https://doi.org/10.1111/j.1462-2920.2010.02356.x)
 - Coates MM et al. (2006). *Journal of Experimental Biology* 209: 3758–3765. [10.1242/jeb.02431](https://doi.org/10.1242/jeb.02431)
+- Conway Morris S, Caron JB (2014). *Nature* 512: 419–422. [10.1038/nature13414](https://doi.org/10.1038/nature13414)
 - Ding W et al. (2019). *Biofouling* 35(2): 230–243. [10.1080/08927014.2019.1593384](https://doi.org/10.1080/08927014.2019.1593384)
 - Douglas RH et al. (1999). *Vision Research* 39: 2817–2832. [10.1016/s0042-6989(98)00332-0](https://doi.org/10.1016/s0042-6989(98)00332-0)
 - Ericson CF et al. (2019). *eLife* 8: e46845. [10.7554/eLife.46845](https://doi.org/10.7554/eLife.46845)
@@ -354,6 +365,7 @@ The claims are the author's. Claude, Anthropic's AI model, wrote the sections he
 - Kanaya HJ et al. (2020). *Science Advances*. [10.1126/sciadv.abb9415](https://doi.org/10.1126/sciadv.abb9415)
 - Lang AS, Zhaxybayeva O, Beatty JT (2012). *Nature Reviews Microbiology* 10: 472–482. [10.1038/nrmicro2802](https://doi.org/10.1038/nrmicro2802)
 - Manefield M et al. (1999). *Microbiology* 145: 283–291. [10.1099/13500872-145-2-283](https://doi.org/10.1099/13500872-145-2-283)
+- Martin MW et al. (2000). *Science* 288: 841–845. [10.1126/science.288.5467.841](https://doi.org/10.1126/science.288.5467.841)
 - McCall AS et al. (2014). *Cell* 157: 1380–1392. [10.1016/j.cell.2014.05.009](https://doi.org/10.1016/j.cell.2014.05.009)
 - Medina M et al. (2011). *Marine Genomics* 4: 51–59. [10.1016/j.margen.2010.12.006](https://doi.org/10.1016/j.margen.2010.12.006)
 - Nagasaka M et al. (2023). *Chemistry & Biodiversity* 20: e202300791. [10.1002/cbdv.202300791](https://doi.org/10.1002/cbdv.202300791)

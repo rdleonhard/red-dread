@@ -205,6 +205,16 @@ Two of the new claims need narrowing before they can be tested. Sex cannot have 
 
 So the tool is far older than the period, and *Pseudoalteromonas* holds its copy by transfer, patchily, at a date nobody has measured. Comparing the family tree of the injector genes with the family tree of the bacteria that carry them could put bounds on that date. That is test 5 applied to this suspect.
 
+*When the carrageenan enzymes arose. Looked up by Claude at the author's request, 21 December 2026.* No published date was found. What the literature does say:
+
+- **They were adapted from an older enzyme.** The family that holds one kind of carrageenan enzyme also holds enzymes for other sugars, and their likeness "has arisen through gene duplication, likely from an ancestral protein with laminarinase activity" ([Barbeyron et al. 1998](https://doi.org/10.1093/oxfordjournals.molbev.a025952)).
+- **The ability arose more than once.** The enzyme for the most heavily sulfated carrageenan belongs to "a new family" that is "unrelated to" the families holding the other two kinds (Guibet et al. 2007, above).
+- **The full pathway was assembled in steps.** It is "well conserved in marine Bacteroidetes but modified in other phyla", and "may be the result of multiple evolutionary events including gene duplications and horizontal gene transfers" ([Ficko-Blean et al. 2017](https://doi.org/10.1038/s41467-017-01832-6)).
+- **Gut bacteria of land animals carry it.** Carrageenan digestion "is widespread among geographically and taxonomically distinct ruminants", "a latent trait" carried by their gut bacteria, in pathways "structurally distinct from those found in marine bacteria, highlighting a complex and ancient evolutionary history" ([Tingley et al. 2026](https://doi.org/10.1038/s41467-026-70776-7)). The abstract gives no date.
+- **A limit from the algae themselves.** An enzyme for carrageenan cannot be older than algae that make carrageenan. One dated family tree puts the origin of the main class of red seaweeds at "approximately 943 (817-1,049) million years ago", and the split that produced the subclass containing the carrageenan-making seaweeds at about "508 (442-580)" million years ago ([Yang et al. 2016](https://doi.org/10.1038/srep21361)). That carrageenan is confined to that subclass I state from general knowledge.
+
+So the enzymes have no measured date, and on these figures carrageenan itself may be younger than the period: its makers appear after the glaciations and about the start of the Cambrian. Enzymes for the older wall sugars of red algae, such as porphyran, are the ones whose date would bear on the period.
+
 **Tests for the virus account†.** *Proposed by Claude from the author's statement above.*
 
 1. *The crew makes the defence.* Grow a chemically defended red alga without its inherited bacteria. *Prediction:* it stops making its defence compounds. *Counts against it:* it makes them as before.
@@ -283,6 +293,7 @@ I use these terms in my own notes. I record them here with the date, 20 December
 - That the end of each Cryogenian glaciation was a time of rapid warming (section 6).
 - That viruses of bacteria are about as old as bacteria, and that the second Cryogenian glaciation ended about 635 million years ago and the Cambrian began about 539 million years ago (section 6).
 - That the relatives of *Ruegeria* are well-known makers of virus-like gene transfer particles, and that sponges are among the oldest animal groups (section 6).
+- That carrageenan is made only by seaweeds of one subclass of red algae (section 6).
 
 ## How this was made
 
@@ -292,6 +303,7 @@ The claims are the author's. Claude, Anthropic's AI model, wrote the sections he
 
 - Alker AT et al. (2020). *Environmental Microbiology* 22(11): 4689–4701. [10.1111/1462-2920.15211](https://doi.org/10.1111/1462-2920.15211)
 - Balzer I, Hardeland R (1991). *Science* 253: 795–797. [10.1126/science.1876838](https://doi.org/10.1126/science.1876838)
+- Barbeyron T, Gerard A, Potin P, Henrissat B, Kloareg B (1998). *Molecular Biology and Evolution* 15(5): 528–537. [10.1093/oxfordjournals.molbev.a025952](https://doi.org/10.1093/oxfordjournals.molbev.a025952)
 - Bengtson S, Sallstedt T, Belivanova V, Whitehouse M (2017). *PLoS Biology* 15(3): e2000735. [10.1371/journal.pbio.2000735](https://doi.org/10.1371/journal.pbio.2000735)
 - Bordenstein SR, Bordenstein SR (2011). *PLoS ONE* 6(12): e29106. [10.1371/journal.pone.0029106](https://doi.org/10.1371/journal.pone.0029106)
 - Breeling JL, Onderdonk AB, Cisneros RL, Kasper DL (1988). *Infection and Immunity* 56(7): 1754–1759. [10.1128/iai.56.7.1754-1759.1988](https://doi.org/10.1128/iai.56.7.1754-1759.1988)
@@ -303,6 +315,7 @@ The claims are the author's. Claude, Anthropic's AI model, wrote the sections he
 - Ding W et al. (2019). *Biofouling* 35(2): 230–243. [10.1080/08927014.2019.1593384](https://doi.org/10.1080/08927014.2019.1593384)
 - Douglas RH et al. (1999). *Vision Research* 39: 2817–2832. [10.1016/s0042-6989(98)00332-0](https://doi.org/10.1016/s0042-6989(98)00332-0)
 - Ericson CF et al. (2019). *eLife* 8: e46845. [10.7554/eLife.46845](https://doi.org/10.7554/eLife.46845)
+- Ficko-Blean E et al. (2017). *Nature Communications* 8: 1685. [10.1038/s41467-017-01832-6](https://doi.org/10.1038/s41467-017-01832-6)
 - Freese JM, Lane CE (2017). *Molecular and Biochemical Parasitology* 214: 105–111. [10.1016/j.molbiopara.2017.04.006](https://doi.org/10.1016/j.molbiopara.2017.04.006)
 - Garm A et al. (2007). *Journal of Comparative Physiology A* 193: 547–557. [10.1007/s00359-007-0211-4](https://doi.org/10.1007/s00359-007-0211-4)
 - Gavelis GS et al. (2015). *Nature* 523: 204–207. [10.1038/nature14593](https://doi.org/10.1038/nature14593)
@@ -323,8 +336,10 @@ The claims are the author's. Claude, Anthropic's AI model, wrote the sections he
 - Speijer D, Lukeš J, Eliáš M (2015). *PNAS* 112(29): 8827–8834. [10.1073/pnas.1501725112](https://doi.org/10.1073/pnas.1501725112)
 - Tan DX et al. (2013). *Journal of Pineal Research* 54: 127–138. [10.1111/jpi.12026](https://doi.org/10.1111/jpi.12026)
 - Tebben J et al. (2015). *Scientific Reports* 5: 10803. [10.1038/srep10803](https://doi.org/10.1038/srep10803)
+- Tingley JP et al. (2026). *Nature Communications* 17: 4237. [10.1038/s41467-026-70776-7](https://doi.org/10.1038/s41467-026-70776-7)
 - Tosches MA et al. (2014). *Cell* 159: 46–57. [10.1016/j.cell.2014.07.042](https://doi.org/10.1016/j.cell.2014.07.042)
 - Weinberger F et al. (2007). *Journal of Experimental Botany* 58(15–16): 4365–4372. [10.1093/jxb/erm303](https://doi.org/10.1093/jxb/erm303)
+- Yang EC, Boo SM, Bhattacharya D, Saunders GW et al. (2016). *Scientific Reports* 6: 21361. [10.1038/srep21361](https://doi.org/10.1038/srep21361)
 - Zan J et al. (2019). *Science* 364(6445): eaaw6732. [10.1126/science.aaw6732](https://doi.org/10.1126/science.aaw6732)
 - Zhao J et al. (2012). *Journal of Athletic Training* 47: 673–678. [10.4085/1062-6050-47.6.08](https://doi.org/10.4085/1062-6050-47.6.08)
 - Zumberge JA, Rocher D, Love GD (2020). *Geobiology* 18(3): 326–347. [10.1111/gbi.12378](https://doi.org/10.1111/gbi.12378)

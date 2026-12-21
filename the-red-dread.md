@@ -115,7 +115,11 @@ This is the strongest section, because it names a result that would count agains
 
 ### Leonhard's response
 
-*[Not yet written.]*
+*21 December 2026, in my own words, on the ordinary explanation offered above for blue light. From a longer statement printed in full in [After the Red Dread](https://github.com/rdleonhard/after-the-red-dread), section 7:* "The pushback is fine, except that there's clearly a reason they're avoiding the surface during the dark, as much as they can if the light they're looking for is blue. And they have to expend energy to get all the way up there. And keep in mind, there are other strategies here besides waiting for the blue light. But, anyway, "ordinary one" doesn't actually explain anything because a mesh of cells cannot produce a trillion copies that will evolve something that's good for the colony, especially with zero variance (or very close to) of the mitochondria and the highly limited and conservative variance of the archeon. The best adaption it could hope for is to be free of the mesh and reproduce normally. I mean, i'd think it'd be easy to prove mathematically that a jelly couldn't evolve an eye on its own. You'd run the calculations of, given the variance of the mesh, which I assume is already documented many times over, how many generations of jellies would it take to evolve the genes necessary for its current eye? Then run the numbers and you'd find it will never evolve an eye, unless you go into deep time numbers where entropy resets or something. Imagine being meshed with a major mutation. It's cancer. If anything , you'd need to evolve something to kill it and maintain order, or cut the mesh loose. You'd have to have trillions of those high variance major mutations before something beneficial TO THE INDIVIDUAL CELL, NOT THE COLONY, which blind evolution cannot produce."
+
+*On the calculation the author proposes. This is Claude's.* A calculation of this kind has been published, and it came out the other way: starting from "a light-sensitive patch" and allowing only "continuous small improvements", "even with a consistently pessimistic approach the time required becomes amazingly short: only a few hundred thousand years" ([Nilsson & Pelger 1994](https://doi.org/10.1098/rspb.1994.0048)). It does not settle the author's point, because it assumes that heritable variation in the eye is available each generation, and that supply is what he denies. Three things bear on the supply. First, the standard account does not have a mutant cell competing inside the body: each animal starts as one cell, a mutation in that cell is in every cell of the animal, and selection acts between animals. Second, in a coral even mutations that arise in the body reach the young: offspring "harbored 50% of the 268 somatic mutations present in their parent" and "grew into healthy juvenile corals" ([Vasquez Kuntz et al. 2022](https://doi.org/10.1126/sciadv.abn0707)). Third, eyes arose "at least eight times" in jellyfish and their relatives, each time "from ancestral photoreceptor cells" already present ([Picciani et al. 2018](https://doi.org/10.1016/j.cub.2018.05.055)). The calculation the author asks for would need the mutation rate per generation, the number of animals alive, and the number of separate changes an eye requires. The first two are measurable. The third is the open quantity, and I do not know of an agreed figure for it. So the calculation can be set up, but I cannot say it would come out as the author expects, and the one published attempt did not.
+
+*[The rest is not yet written.]*
 
 ---
 
@@ -261,7 +265,9 @@ The claims are the author's. Claude, Anthropic's AI model, wrote the sections he
 - Kanaya HJ et al. (2020). *Science Advances*. [10.1126/sciadv.abb9415](https://doi.org/10.1126/sciadv.abb9415)
 - Levy O et al. (2007). *Science* 318(5849): 467–470. [10.1126/science.1145432](https://doi.org/10.1126/science.1145432)
 - Nath RD et al. (2017). *Current Biology* 27(19): 2984–2990. [10.1016/j.cub.2017.08.014](https://doi.org/10.1016/j.cub.2017.08.014)
+- Nilsson DE, Pelger S (1994). *Proceedings of the Royal Society B* 256(1345): 53–58. [10.1098/rspb.1994.0048](https://doi.org/10.1098/rspb.1994.0048)
 - Pan R et al. (2023). *Frontiers in Psychiatry* 14: 1200350. [10.3389/fpsyt.2023.1200350](https://doi.org/10.3389/fpsyt.2023.1200350)
+- Picciani N et al. (2018). *Current Biology* 28(15): 2413–2419. [10.1016/j.cub.2018.05.055](https://doi.org/10.1016/j.cub.2018.05.055)
 - Rasher DB, Hay ME (2010). *PNAS* 107(21): 9683–9688. [10.1073/pnas.0912095107](https://doi.org/10.1073/pnas.0912095107)
 - Rivera AS et al. (2012). *Journal of Experimental Biology* 215(8): 1278–1286. [10.1242/jeb.067140](https://doi.org/10.1242/jeb.067140)
 - Schuergers N et al. (2016). *eLife*. [10.7554/eLife.12620](https://doi.org/10.7554/eLife.12620)
@@ -269,6 +275,7 @@ The claims are the author's. Claude, Anthropic's AI model, wrote the sections he
 - Tan DX et al. (2013). *Journal of Pineal Research* 54: 127–138. [10.1111/jpi.12026](https://doi.org/10.1111/jpi.12026)
 - Tebben J et al. (2015). *Scientific Reports* 5: 10803. [10.1038/srep10803](https://doi.org/10.1038/srep10803)
 - Tosches MA et al. (2014). *Cell* 159: 46–57. [10.1016/j.cell.2014.07.042](https://doi.org/10.1016/j.cell.2014.07.042)
+- Vasquez Kuntz KL et al. (2022). *Science Advances* 8(35): eabn0707. [10.1126/sciadv.abn0707](https://doi.org/10.1126/sciadv.abn0707)
 - Weinberger F et al. (2007). *Journal of Experimental Botany* 58(15–16): 4365–4372. [10.1093/jxb/erm303](https://doi.org/10.1093/jxb/erm303)
 - Zhao J et al. (2012). *Journal of Athletic Training* 47: 673–678. [10.4085/1062-6050-47.6.08](https://doi.org/10.4085/1062-6050-47.6.08)
 - Zumberge JA, Rocher D, Love GD (2020). *Geobiology* 18(3): 326–347. [10.1111/gbi.12378](https://doi.org/10.1111/gbi.12378)

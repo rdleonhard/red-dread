@@ -196,6 +196,15 @@ Two of the new claims need narrowing before they can be tested. Sex cannot have 
 - **The group that includes *Ruegeria*.** A *Ruegeria* is the bacterium that invades and bleaches the red alga in section 6 (Case et al. 2011, above). Virus-like particles that bacteria make from tamed viruses, and use to pass their own genes around, are known "in a wide range of prokaryotes" ([Lang, Zhaxybayeva & Beatty 2012](https://doi.org/10.1038/nrmicro2802)); that *Ruegeria*'s relatives are among the best-known makers of them I state from general knowledge.
 - **The bacteria living in sponges, with their viruses.** Viruses of sponge bacteria carry a protein that "modulates the eukaryotic host immune response against bacteria", and the authors predict that it serves "to facilitate coexistence in the tripartite interplay between phages, symbionts, and sponges" ([Jahn et al. 2019](https://doi.org/10.1016/j.chom.2019.08.019)). This is a crew whose virus works for it, in one of the oldest animal groups.
 
+*When* Pseudoalteromonas *got its injector. Looked up by Claude at the author's request, 21 December 2026.* No published date was found. What the literature does say:
+
+- The family of injectors is old. One study concludes that the change from virus tail to injector "occurred in bacteria early in evolution and only once", and that the gene clusters "have been horizontally transferred to some of the bacterial lineages and to the Archaea" ([Sarris et al. 2014](https://doi.org/10.1093/gbe/evu136)). No figure in years is given.
+- In *Pseudoalteromonas* it is not a fixed inheritance. Only "9 of 19 sequenced *P. luteoviolacea* genomes" carry the genes ([Alker et al. 2020](https://doi.org/10.1111/1462-2920.15211)), and a survey of marine biofilms found "mac genes transfers among different microbial taxa", including between *Pseudoalteromonas* and the unrelated *Streptomyces* ([Ding et al. 2019](https://doi.org/10.1080/08927014.2019.1593384)).
+- The same injectors are "lethal to larvae of the cnidarian *Hydractinia*" (Alker et al. 2020).
+- A 2023 review states that how such injectors arise "remains unclear" ([Heiman et al. 2023](https://doi.org/10.3389/fmicb.2023.1264877)).
+
+So the tool is far older than the period, and *Pseudoalteromonas* holds its copy by transfer, patchily, at a date nobody has measured. Comparing the family tree of the injector genes with the family tree of the bacteria that carry them could put bounds on that date. That is test 5 applied to this suspect.
+
 **Tests for the virus account†.** *Proposed by Claude from the author's statement above.*
 
 1. *The crew makes the defence.* Grow a chemically defended red alga without its inherited bacteria. *Prediction:* it stops making its defence compounds. *Counts against it:* it makes them as before.
@@ -281,6 +290,7 @@ The claims are the author's. Claude, Anthropic's AI model, wrote the sections he
 
 ## References
 
+- Alker AT et al. (2020). *Environmental Microbiology* 22(11): 4689–4701. [10.1111/1462-2920.15211](https://doi.org/10.1111/1462-2920.15211)
 - Balzer I, Hardeland R (1991). *Science* 253: 795–797. [10.1126/science.1876838](https://doi.org/10.1126/science.1876838)
 - Bengtson S, Sallstedt T, Belivanova V, Whitehouse M (2017). *PLoS Biology* 15(3): e2000735. [10.1371/journal.pbio.2000735](https://doi.org/10.1371/journal.pbio.2000735)
 - Bordenstein SR, Bordenstein SR (2011). *PLoS ONE* 6(12): e29106. [10.1371/journal.pone.0029106](https://doi.org/10.1371/journal.pone.0029106)
@@ -290,6 +300,7 @@ The claims are the author's. Claude, Anthropic's AI model, wrote the sections he
 - Brown SP, Le Chat L, De Paepe M, Taddei F (2006). *Current Biology* 16(20): 2048–2052. [10.1016/j.cub.2006.08.089](https://doi.org/10.1016/j.cub.2006.08.089)
 - Case RJ et al. (2011). *Environmental Microbiology* 13(2): 529–537. [10.1111/j.1462-2920.2010.02356.x](https://doi.org/10.1111/j.1462-2920.2010.02356.x)
 - Coates MM et al. (2006). *Journal of Experimental Biology* 209: 3758–3765. [10.1242/jeb.02431](https://doi.org/10.1242/jeb.02431)
+- Ding W et al. (2019). *Biofouling* 35(2): 230–243. [10.1080/08927014.2019.1593384](https://doi.org/10.1080/08927014.2019.1593384)
 - Douglas RH et al. (1999). *Vision Research* 39: 2817–2832. [10.1016/s0042-6989(98)00332-0](https://doi.org/10.1016/s0042-6989(98)00332-0)
 - Ericson CF et al. (2019). *eLife* 8: e46845. [10.7554/eLife.46845](https://doi.org/10.7554/eLife.46845)
 - Freese JM, Lane CE (2017). *Molecular and Biochemical Parasitology* 214: 105–111. [10.1016/j.molbiopara.2017.04.006](https://doi.org/10.1016/j.molbiopara.2017.04.006)
@@ -299,6 +310,7 @@ The claims are the author's. Claude, Anthropic's AI model, wrote the sections he
 - Haddock SHD, Dunn CW, Pugh PR, Schnitzler CE (2005). *Science* 309(5732): 263. [10.1126/science.1110441](https://doi.org/10.1126/science.1110441)
 - Hatfield BM et al. (2023). *PNAS* 120(38): e2309632120. [10.1073/pnas.2309632120](https://doi.org/10.1073/pnas.2309632120)
 - Hehemann JH et al. (2010). *Nature* 464: 908–912. [10.1038/nature08937](https://doi.org/10.1038/nature08937)
+- Heiman CM et al. (2023). *Frontiers in Microbiology* 14: 1264877. [10.3389/fmicb.2023.1264877](https://doi.org/10.3389/fmicb.2023.1264877)
 - Jahn MT et al. (2019). *Cell Host & Microbe* 26: 542–550. [10.1016/j.chom.2019.08.019](https://doi.org/10.1016/j.chom.2019.08.019)
 - Kanaya HJ et al. (2020). *Science Advances*. [10.1126/sciadv.abb9415](https://doi.org/10.1126/sciadv.abb9415)
 - Lang AS, Zhaxybayeva O, Beatty JT (2012). *Nature Reviews Microbiology* 10: 472–482. [10.1038/nrmicro2802](https://doi.org/10.1038/nrmicro2802)
@@ -306,6 +318,7 @@ The claims are the author's. Claude, Anthropic's AI model, wrote the sections he
 - Nath RD et al. (2017). *Current Biology* 27(19): 2984–2990. [10.1016/j.cub.2017.08.014](https://doi.org/10.1016/j.cub.2017.08.014)
 - Pan R et al. (2023). *Frontiers in Psychiatry* 14: 1200350. [10.3389/fpsyt.2023.1200350](https://doi.org/10.3389/fpsyt.2023.1200350)
 - Rasher DB, Hay ME (2010). *PNAS* 107(21): 9683–9688. [10.1073/pnas.0912095107](https://doi.org/10.1073/pnas.0912095107)
+- Sarris PF, Ladoukakis ED, Panopoulos NJ, Scoulica EV (2014). *Genome Biology and Evolution* 6(7): 1739–1747. [10.1093/gbe/evu136](https://doi.org/10.1093/gbe/evu136)
 - Schuergers N et al. (2016). *eLife*. [10.7554/eLife.12620](https://doi.org/10.7554/eLife.12620)
 - Speijer D, Lukeš J, Eliáš M (2015). *PNAS* 112(29): 8827–8834. [10.1073/pnas.1501725112](https://doi.org/10.1073/pnas.1501725112)
 - Tan DX et al. (2013). *Journal of Pineal Research* 54: 127–138. [10.1111/jpi.12026](https://doi.org/10.1111/jpi.12026)

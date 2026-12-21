@@ -221,6 +221,15 @@ So the enzymes have no measured date, and on these figures carrageenan itself ma
 
 *On the author's question about goitre, the same day.* A goitre is an enlarged thyroid gland, and iodine deficiency is its classic cause; goitre is one of the standard measures of a population's iodine supply ([Zimmermann 2009](https://doi.org/10.1210/er.2009-0011)). I found nothing linking goitre to the carrageenan enzyme or to gut bacteria. The published link between the thyroid and algae is iodine. Thyroid hormones are "built from tyrosine and iodine", and one proposal holds that "exogenous sources of TH (from food) may have been ancestral", with animals later evolving to make their own ([Heyland & Moroz 2005](https://doi.org/10.1242/jeb.01877)). The red alga in this section defends itself with iodine and bromine chemistry (Weinberger et al. 2007).
 
+*Added 21 December 2026, the author, in his own words:* "Yeah, it could be fundamental, one of the crew that used to feed on the OG, later adapted to sting the Red? Does any animal sting the red? Does it have the enzyme? It's interesting that an adaption might've been to use the iodine and bromine for some reason. We might have a bit of a predator here, something that stalks and devours the toxins. What would that even be?"
+
+*Claude's answer, the same day, from published work.*
+
+- **An animal that eats red algae and keeps their chemistry: the sea hare.** Sea hares "are thought to produce" the deterrent in their purple ink "from phycoerythrin, a photosynthetic pigment in their red-algal diet" ([Kamio et al. 2010](https://doi.org/10.1002/cbdv.201000006)). Bromine- and chlorine-bearing compounds are recovered from the digestive organ of a sea hare, in a study that also traces "the types of red algae" it feeds on ([Nagasaka et al. 2023](https://doi.org/10.1002/cbdv.202300791)). The sea hare also sleeps: its rest "fulfills all invertebrate characteristics of sleep" ([Vorster et al. 2014](https://doi.org/10.5665/sleep.3992)).
+- **Bacteria that consume the bromine compounds.** Bacteria living in a marine sponge strip the bromine from brominated compounds, and carry gene motifs suggesting they gain energy by doing so ([Ahn et al. 2003](https://doi.org/10.1128/AEM.69.7.4159-4166.2003)). Here the compounds are the sponge's own.
+- **Every animal needs bromine.** Bromide is "a required cofactor" for the cross-links in the collagen sheet that underlies animal tissues, and "bromine is an essential trace element for all animals" ([McCall et al. 2014](https://doi.org/10.1016/j.cell.2014.05.009)). With iodine in thyroid hormone, noted above, that makes two elements central to the red alga's chemistry on which animal bodies depend.
+- **Not found.** I know of no animal that stings red algae, and of no animal that makes a carrageenan enzyme itself. In the cases above the digesting is done by bacteria in the gut.
+
 **Tests for the virus account†.** *Proposed by Claude from the author's statement above.*
 
 1. *The crew makes the defence.* Grow a chemically defended red alga without its inherited bacteria. *Prediction:* it stops making its defence compounds. *Counts against it:* it makes them as before.
@@ -308,6 +317,7 @@ The claims are the author's. Claude, Anthropic's AI model, wrote the sections he
 
 ## References
 
+- Ahn YB, Rhee SK, Fennell DE, Kerkhof LJ, Hentschel U et al. (2003). *Applied and Environmental Microbiology* 69(7): 4159–4166. [10.1128/AEM.69.7.4159-4166.2003](https://doi.org/10.1128/AEM.69.7.4159-4166.2003)
 - Alker AT et al. (2020). *Environmental Microbiology* 22(11): 4689–4701. [10.1111/1462-2920.15211](https://doi.org/10.1111/1462-2920.15211)
 - Balzer I, Hardeland R (1991). *Science* 253: 795–797. [10.1126/science.1876838](https://doi.org/10.1126/science.1876838)
 - Barbeyron T, Gerard A, Potin P, Henrissat B, Kloareg B (1998). *Molecular Biology and Evolution* 15(5): 528–537. [10.1093/oxfordjournals.molbev.a025952](https://doi.org/10.1093/oxfordjournals.molbev.a025952)
@@ -333,9 +343,12 @@ The claims are the author's. Claude, Anthropic's AI model, wrote the sections he
 - Heiman CM et al. (2023). *Frontiers in Microbiology* 14: 1264877. [10.3389/fmicb.2023.1264877](https://doi.org/10.3389/fmicb.2023.1264877)
 - Heyland A, Moroz LL (2005). *Journal of Experimental Biology* 208: 4355–4361. [10.1242/jeb.01877](https://doi.org/10.1242/jeb.01877)
 - Jahn MT et al. (2019). *Cell Host & Microbe* 26: 542–550. [10.1016/j.chom.2019.08.019](https://doi.org/10.1016/j.chom.2019.08.019)
+- Kamio M, Nguyen L, Yaldiz S, Derby CD (2010). *Chemistry & Biodiversity* 7: 1183–1197. [10.1002/cbdv.201000006](https://doi.org/10.1002/cbdv.201000006)
 - Kanaya HJ et al. (2020). *Science Advances*. [10.1126/sciadv.abb9415](https://doi.org/10.1126/sciadv.abb9415)
 - Lang AS, Zhaxybayeva O, Beatty JT (2012). *Nature Reviews Microbiology* 10: 472–482. [10.1038/nrmicro2802](https://doi.org/10.1038/nrmicro2802)
 - Manefield M et al. (1999). *Microbiology* 145: 283–291. [10.1099/13500872-145-2-283](https://doi.org/10.1099/13500872-145-2-283)
+- McCall AS et al. (2014). *Cell* 157: 1380–1392. [10.1016/j.cell.2014.05.009](https://doi.org/10.1016/j.cell.2014.05.009)
+- Nagasaka M et al. (2023). *Chemistry & Biodiversity* 20: e202300791. [10.1002/cbdv.202300791](https://doi.org/10.1002/cbdv.202300791)
 - Nath RD et al. (2017). *Current Biology* 27(19): 2984–2990. [10.1016/j.cub.2017.08.014](https://doi.org/10.1016/j.cub.2017.08.014)
 - Pan R et al. (2023). *Frontiers in Psychiatry* 14: 1200350. [10.3389/fpsyt.2023.1200350](https://doi.org/10.3389/fpsyt.2023.1200350)
 - Rasher DB, Hay ME (2010). *PNAS* 107(21): 9683–9688. [10.1073/pnas.0912095107](https://doi.org/10.1073/pnas.0912095107)
@@ -346,6 +359,7 @@ The claims are the author's. Claude, Anthropic's AI model, wrote the sections he
 - Tebben J et al. (2015). *Scientific Reports* 5: 10803. [10.1038/srep10803](https://doi.org/10.1038/srep10803)
 - Tingley JP et al. (2026). *Nature Communications* 17: 4237. [10.1038/s41467-026-70776-7](https://doi.org/10.1038/s41467-026-70776-7)
 - Tosches MA et al. (2014). *Cell* 159: 46–57. [10.1016/j.cell.2014.07.042](https://doi.org/10.1016/j.cell.2014.07.042)
+- Vorster AP, Krishnan HC, Cirelli C, Lyons LC (2014). *Sleep* 37: 1453–1463. [10.5665/sleep.3992](https://doi.org/10.5665/sleep.3992)
 - Weinberger F et al. (2007). *Journal of Experimental Botany* 58(15–16): 4365–4372. [10.1093/jxb/erm303](https://doi.org/10.1093/jxb/erm303)
 - Yang EC, Boo SM, Bhattacharya D, Saunders GW et al. (2016). *Scientific Reports* 6: 21361. [10.1038/srep21361](https://doi.org/10.1038/srep21361)
 - Zan J et al. (2019). *Science* 364(6445): eaaw6732. [10.1126/science.aaw6732](https://doi.org/10.1126/science.aaw6732)

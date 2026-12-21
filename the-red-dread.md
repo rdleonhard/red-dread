@@ -164,10 +164,16 @@ Neither background paper bears on what came first. The cyanobacterium senses the
 
 *Added later still on 20 December 2026, in my own words:* "The Dread gets contained in the non iced areas, then spreads again, then contracts during the second ice. The fish comes out as built to survive the dread. Prediction: its prime mission is protecting the crew, so that it will appear designed to protect it. The dread might be another reason to invent death, where the hull is infected, so the escape eggs must be launched. Sex could also be invented during this time, where the male ventures first, and the female trails behind. The crew must survive. Something causes the Red supply to shrink or not grow as fast as its native microbes, who make the desperate decision to betray it and eat it. Red Team wouldn't eat its own colony unless things were already desperate. What made it desperate?"
 
+*Added later still on 20 December 2026, in my own words, on what ended it:* "With our view, the substrate holds its bacteria in check because the crew, the inherited one, designed it that way. What we actually might've seen is the first designed virus that killed the crew. This might've been the innovation that finally ended the Red Dread: the Red Crew getting decimated, leading to the algae being crew-less, then devoured by the non-inherited microbiome. ... If a bacteria learned how to edit a phage at this point, we'd have our contender for the next era."
+
 *Background, added the same day. This summary is Claude's.*
 
 - **On living reefs, what stops the harm is being eaten.** In the study of seaweeds that kill coral tissue on contact, the seaweeds "were rapidly consumed when placed on a Pacific reef protected from fishing", and the authors conclude that "herbivory will suppress seaweeds and lower frequency of allelopathic damage to corals" (Rasher & Hay 2010, cited in section 3).
 - **A living red alga is eaten by its own bacteria when its chemistry fails.** The red seaweed *Delisea pulchra* "utilizes a chemical defence - furanones - to inhibit colonization and infection" by a bacterium that otherwise "formed biofilms, invaded and bleached" it. The disease appears in summer, "when ocean temperatures are at their peak and the chemical defences of the alga are reduced" ([Case et al. 2011](https://doi.org/10.1111/j.1462-2920.2010.02356.x)). The furanones work by jamming the signals bacteria use to coordinate ([Manefield et al. 1999](https://doi.org/10.1099/13500872-145-2-283)).
+- **An alga's chemical defence can be made by a bacterium living inside it.** In the green alga *Bryopsis*, "an intracellular bacterial symbiont" makes "a library of complex molecules (the kahalalides) for chemical defense of the host". The bacterium "has lost many essential traits for free living and acts as a factory" ([Zan et al. 2019](https://doi.org/10.1126/science.aaw6732)). This is a green alga. It is not shown for red algae.
+- **Heat wakes a virus that kills an inherited bacterium.** In a wasp, heat raised the density of the virus carried by its inherited bacterium, *Wolbachia*, to "552% higher than the room temperature control", and "in all cases where Wolbachia densities decline due to temperature changes, phage WO densities increase". The authors note that "temperature shock enhances bacteriophage inducibility and the ensuing bacterial mortality" in many bacteria ([Bordenstein & Bordenstein 2011](https://doi.org/10.1371/journal.pone.0029106)).
+- **Bacteria use viruses as weapons against other bacteria.** Bacteria that carry a virus they are immune to can release it on competitors, which "become factories producing more phage". The authors conclude that "the release of temperate phage is superior as a strategy of invasion" ([Brown et al. 2006](https://doi.org/10.1016/j.cub.2006.08.089)).
+- **Bacteria have turned virus parts into tools that act on animals.** The larva of a marine tubeworm transforms into its adult form when a bacterium releases "phage tail-like contractile injection systems" that deliver a protein into it ([Ericson et al. 2019](https://doi.org/10.7554/eLife.46845)).
 - **Sex is older than this period.** A survey of the genes for cell and nuclear fusion across eukaryotes concludes that sex was "already present in the last eukaryotic common ancestor" ([Speijer, Lukeš & Eliáš 2015](https://doi.org/10.1073/pnas.1501725112)).
 - **Gut bacteria have acquired the genes to digest red algae.** Enzymes that break down porphyran, a sugar "from marine red algae of the genus *Porphyra*", were "transferred to the gut bacterium *Bacteroides plebeius*" from marine bacteria, and are frequent in people who eat seaweed ([Hehemann et al. 2010](https://doi.org/10.1038/nature08937)).
 
@@ -181,9 +187,21 @@ The one study cited here on timing has the order reversed for algae as a whole: 
 
 Two of the new claims need narrowing before they can be tested. Sex cannot have been invented in this period if it was present in the first eukaryotes; what could be new is separate sexes, or the sexes behaving differently, and the claim should say which. And "will appear designed to protect the crew" cannot fail as worded, since any feature of a fish can be read that way afterwards. It becomes a test if it names a feature in advance that protects the inherited bacteria at a cost to the fish itself.
 
+**Tests for the virus account†.** *Proposed by Claude from the author's statement above.*
+
+1. *The crew makes the defence.* Grow a chemically defended red alga without its inherited bacteria. *Prediction:* it stops making its defence compounds. *Counts against it:* it makes them as before.
+2. *Heat, then virus, then collapse.* In a living red alga that bleaches in warm water, viruses of its resident bacteria should rise, and those bacteria fall, before the invading bacterium takes hold. *Counts against it:* the resident bacteria are unchanged until after the invasion.
+3. *The scar.* The inherited bacteria of living red algae should show a past collapse in numbers near the end of the glaciations, and carry more defences against viruses than their free-living relatives. *Counts against it:* neither.
+4. *The rocks.* Where green algae replace red in the record, 659 to 645 million years ago ([Brocks et al. 2017](https://doi.org/10.1038/nature23457)), bacterial markers should rise against red algal markers before the green algal markers rise. *Counts against it:* a direct replacement with no bacterial interval.
+5. *The next era.* The virus-derived injection systems that bacteria aim at animal cells should date to after the glaciations and before the Cambrian, about 635 to 539 million years ago. *Counts against it:* they are far older than animals.
+
+*Added later still on 20 December 2026.* Viruses of bacteria are generally held to be about as old as bacteria, which I state from general knowledge, so the virus in this account is not the first of its kind. Two published routes are open to the author and they differ. In one, a rival bacterium releases a virus as a weapon. In the other, nobody designs anything: heat wakes a dormant virus the crew already carries. The second fits the warming at the end of a glaciation and needs no new invention. From the end of the second glaciation to the start of the Cambrian is about 96 million years on the usual dates, which I also state from general knowledge.
+
 ### Leonhard's response
 
-*[Not yet written.]*
+*On the pushback about the fish, 20 December 2026, in my own words:* "Your pushback is a heuristic that I don't feel the need to otherwise address, not that I don't appreciate it."
+
+*[The rest is not yet written.]*
 
 ---
 
@@ -244,6 +262,7 @@ I use these terms in my own notes. I record them here with the date, 20 December
 - That food in the sea is made in the sunlit surface layer (section 3).
 - That the first fish date to about 520 million years ago (section 6).
 - That the end of each Cryogenian glaciation was a time of rapid warming (section 6).
+- That viruses of bacteria are about as old as bacteria, and that the second Cryogenian glaciation ended about 635 million years ago and the Cambrian began about 539 million years ago (section 6).
 
 ## How this was made
 
@@ -253,11 +272,14 @@ The claims are the author's. Claude, Anthropic's AI model, wrote the sections he
 
 - Balzer I, Hardeland R (1991). *Science* 253: 795–797. [10.1126/science.1876838](https://doi.org/10.1126/science.1876838)
 - Bengtson S, Sallstedt T, Belivanova V, Whitehouse M (2017). *PLoS Biology* 15(3): e2000735. [10.1371/journal.pbio.2000735](https://doi.org/10.1371/journal.pbio.2000735)
+- Bordenstein SR, Bordenstein SR (2011). *PLoS ONE* 6(12): e29106. [10.1371/journal.pone.0029106](https://doi.org/10.1371/journal.pone.0029106)
 - Brocks JJ et al. (2017). *Nature* 548: 578–581. [10.1038/nature23457](https://doi.org/10.1038/nature23457)
 - Brocks JJ et al. (2023). *Nature* 618: 767–773. [10.1038/s41586-023-06170-w](https://doi.org/10.1038/s41586-023-06170-w)
+- Brown SP, Le Chat L, De Paepe M, Taddei F (2006). *Current Biology* 16(20): 2048–2052. [10.1016/j.cub.2006.08.089](https://doi.org/10.1016/j.cub.2006.08.089)
 - Case RJ et al. (2011). *Environmental Microbiology* 13(2): 529–537. [10.1111/j.1462-2920.2010.02356.x](https://doi.org/10.1111/j.1462-2920.2010.02356.x)
 - Coates MM et al. (2006). *Journal of Experimental Biology* 209: 3758–3765. [10.1242/jeb.02431](https://doi.org/10.1242/jeb.02431)
 - Douglas RH et al. (1999). *Vision Research* 39: 2817–2832. [10.1016/s0042-6989(98)00332-0](https://doi.org/10.1016/s0042-6989(98)00332-0)
+- Ericson CF et al. (2019). *eLife* 8: e46845. [10.7554/eLife.46845](https://doi.org/10.7554/eLife.46845)
 - Freese JM, Lane CE (2017). *Molecular and Biochemical Parasitology* 214: 105–111. [10.1016/j.molbiopara.2017.04.006](https://doi.org/10.1016/j.molbiopara.2017.04.006)
 - Garm A et al. (2007). *Journal of Comparative Physiology A* 193: 547–557. [10.1007/s00359-007-0211-4](https://doi.org/10.1007/s00359-007-0211-4)
 - Gavelis GS et al. (2015). *Nature* 523: 204–207. [10.1038/nature14593](https://doi.org/10.1038/nature14593)
@@ -275,5 +297,6 @@ The claims are the author's. Claude, Anthropic's AI model, wrote the sections he
 - Tebben J et al. (2015). *Scientific Reports* 5: 10803. [10.1038/srep10803](https://doi.org/10.1038/srep10803)
 - Tosches MA et al. (2014). *Cell* 159: 46–57. [10.1016/j.cell.2014.07.042](https://doi.org/10.1016/j.cell.2014.07.042)
 - Weinberger F et al. (2007). *Journal of Experimental Botany* 58(15–16): 4365–4372. [10.1093/jxb/erm303](https://doi.org/10.1093/jxb/erm303)
+- Zan J et al. (2019). *Science* 364(6445): eaaw6732. [10.1126/science.aaw6732](https://doi.org/10.1126/science.aaw6732)
 - Zhao J et al. (2012). *Journal of Athletic Training* 47: 673–678. [10.4085/1062-6050-47.6.08](https://doi.org/10.4085/1062-6050-47.6.08)
 - Zumberge JA, Rocher D, Love GD (2020). *Geobiology* 18(3): 326–347. [10.1111/gbi.12378](https://doi.org/10.1111/gbi.12378)

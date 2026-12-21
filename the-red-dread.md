@@ -101,6 +101,10 @@ Two points on timing, one each way. The disagreement the author lists against hi
 - **Stop and sink is a published reading of melatonin.** In the larvae of a marine worm, melatonin released at night lengthens the pauses of the swimming cilia, and the authors propose it serves "to adjust the vertical position of zooplankton in response to ambient light" (Tosches et al. 2014, cited above).
 - **A relative of the jellyfish uses red as a lure.** A deep-sea siphonophore "twitches glowing lures to attract fish", and the lures hold "red fluorescent material". The authors conclude that "long-wavelength light plays a greater role in marine interactions than previously suspected" ([Haddock et al. 2005](https://doi.org/10.1126/science.1110441)).
 
+*Added 21 December 2026, from a longer statement printed in full in [After the Red Dread](https://github.com/rdleonhard/after-the-red-dread), section 7:* "It's the same with the jelly, which had to adapt in another way, probably avoidance and long periods of inactivity to avoid starvation due to dread. On this note, it's like their eyes can see the deepest penetrating spectrum of light and can lay dormant for long periods deep in the ocean waiting for it. This would be the "all clear" signal that the alga has passed. It would also explain why blue light is the "wake up" signal. This was the most common adaption that the jellies created to avoid the Dread."
+
+*Background. This summary is Claude's.* Corals carry "an ancient family of blue-light-sensing photoreceptors" tied to the timing of spawning ([Levy et al. 2007](https://doi.org/10.1126/science.1145432)), and a sponge larva steers by light through a receptor of the same family ([Rivera et al. 2012](https://doi.org/10.1242/jeb.067140)). That blue light reaches deepest in clear sea water I state from general knowledge. An ordinary explanation is on offer: blue is the light there is at depth, so any animal of the open sea would be tuned to it whether or not red algae were overhead.
+
 ### Claude's pushback
 
 This is the strongest section, because it names a result that would count against it. Three limits on what a positive result would show. It would show that microbes mediate a red-light response in one living animal today, not that sleep began that way. Germ-free animals are often unwell in ways that change behaviour, so the restored-microbiota arm carries the whole comparison and needs a control in which unrelated bacteria are returned. And the published proposal for where melatonin synthesis came from traces it to the ancestors of mitochondria and chloroplasts ([Tan et al. 2013](https://doi.org/10.1111/jpi.12026)), which Leonhard has ruled do not count as the editor; the claim here needs a later, separate bacterial source.
@@ -255,9 +259,11 @@ The claims are the author's. Claude, Anthropic's AI model, wrote the sections he
 - Haddock SHD, Dunn CW, Pugh PR, Schnitzler CE (2005). *Science* 309(5732): 263. [10.1126/science.1110441](https://doi.org/10.1126/science.1110441)
 - Hatfield BM et al. (2023). *PNAS* 120(38): e2309632120. [10.1073/pnas.2309632120](https://doi.org/10.1073/pnas.2309632120)
 - Kanaya HJ et al. (2020). *Science Advances*. [10.1126/sciadv.abb9415](https://doi.org/10.1126/sciadv.abb9415)
+- Levy O et al. (2007). *Science* 318(5849): 467–470. [10.1126/science.1145432](https://doi.org/10.1126/science.1145432)
 - Nath RD et al. (2017). *Current Biology* 27(19): 2984–2990. [10.1016/j.cub.2017.08.014](https://doi.org/10.1016/j.cub.2017.08.014)
 - Pan R et al. (2023). *Frontiers in Psychiatry* 14: 1200350. [10.3389/fpsyt.2023.1200350](https://doi.org/10.3389/fpsyt.2023.1200350)
 - Rasher DB, Hay ME (2010). *PNAS* 107(21): 9683–9688. [10.1073/pnas.0912095107](https://doi.org/10.1073/pnas.0912095107)
+- Rivera AS et al. (2012). *Journal of Experimental Biology* 215(8): 1278–1286. [10.1242/jeb.067140](https://doi.org/10.1242/jeb.067140)
 - Schuergers N et al. (2016). *eLife*. [10.7554/eLife.12620](https://doi.org/10.7554/eLife.12620)
 - Speijer D, Lukeš J, Eliáš M (2015). *PNAS* 112(29): 8827–8834. [10.1073/pnas.1501725112](https://doi.org/10.1073/pnas.1501725112)
 - Tan DX et al. (2013). *Journal of Pineal Research* 54: 127–138. [10.1111/jpi.12026](https://doi.org/10.1111/jpi.12026)

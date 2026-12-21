@@ -10,7 +10,24 @@
 
 > **How each section is laid out.** My view comes first. Then pushback from Claude, Anthropic's AI model, written by Claude and signed as such. Then my response. Tests marked † were worked out in discussion with Claude. The claims are mine. Linked papers show only what those papers show.
 
+> **About the pushback.** I ask Claude, Anthropic's AI model, to give rigorous pushback so that I have to defend my conjectures scientifically. The pushback is Claude's. It is not my view, and printing it does not mean I accept it or the standard explanations it relies on.
+
 > **Where this came from.** These claims were first put on the record in my [claims register of 20 December 2026](https://github.com/rdleonhard/ghostwriter-conjecture/blob/main/journal/2026-12-20-claims-register.md), section B, and appeared the same day in the first posting of The Great Tumor. They were moved here to stand as a paper of their own. My view sections are unchanged from that posting.
+
+---
+
+## Where this sits
+
+I set out the history of complex life as a sequence of six stages. This paper is stage 6.
+
+| Stage | What happens | Where it is argued |
+|---|---|---|
+| 1 | Prokaryotes | Background to all of these papers |
+| 2 | Eukaryotes: single cells that can evolve on their own | [The Ghostwriter conjecture](https://github.com/rdleonhard/ghostwriter-conjecture) |
+| 3 | The first multicellular eukaryote | [The Great Tumor](https://github.com/rdleonhard/great-tumor) |
+| 4 | Prokaryotes expand and adapt on the new food source | [The Great Flourishing](https://github.com/rdleonhard/great-flourishing) |
+| 5 | Two lineages break off the first one | [The Jelly Trees and the Algae](https://github.com/rdleonhard/jelly-trees) |
+| **6** | **Red algae become a universal pressure: an explosion of adaptations, two freezes, and the death of the first lineage** | **This paper** |
 
 ---
 

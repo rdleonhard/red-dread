@@ -7,9 +7,26 @@ Robert Donald Leonhard, J.D., LL.M.
 [![Status: conjecture, untested](https://img.shields.io/badge/status-conjecture%2C%20untested-f47230)](the-red-dread.md)
 [![Read the paper](https://img.shields.io/badge/paper-read%20it-257de0)](the-red-dread.md)
 [![Premise: the Ghostwriter conjecture](https://img.shields.io/badge/premise-Ghostwriter%20conjecture-8a8f98)](https://github.com/rdleonhard/ghostwriter-conjecture)
-[![Companion: The Great Tumor](https://img.shields.io/badge/companion-The%20Great%20Tumor-8a8f98)](https://github.com/rdleonhard/great-tumor)
+[![Stage 3: The Great Tumor](https://img.shields.io/badge/stage%203-The%20Great%20Tumor-8a8f98)](https://github.com/rdleonhard/great-tumor)
+[![Stage 4: The Great Flourishing](https://img.shields.io/badge/stage%204-The%20Great%20Flourishing-8a8f98)](https://github.com/rdleonhard/great-flourishing)
+[![Stage 5: The Jelly Trees and the Algae](https://img.shields.io/badge/stage%205-The%20Jelly%20Trees-8a8f98)](https://github.com/rdleonhard/jelly-trees)
 
 > **This is a conjecture. It has not been tested, and its author cannot test it.** It is neither proven nor disproven. It is published with the objections to it printed beside each claim.
+
+> **About the pushback.** The author asks Claude, Anthropic's AI model, to give rigorous pushback so that he has to defend his conjectures scientifically. The pushback is Claude's. It is not the author's view, and printing it does not mean he accepts it or the standard explanations it relies on.
+
+## Where this sits
+
+Leonhard sets out the history of complex life as a sequence of six stages. This repository is stage 6.
+
+| Stage | What happens | Where it is argued |
+|---|---|---|
+| 1 | Prokaryotes | Background to all of these papers |
+| 2 | Eukaryotes: single cells that can evolve on their own | [The Ghostwriter conjecture](https://github.com/rdleonhard/ghostwriter-conjecture) |
+| 3 | The first multicellular eukaryote | [The Great Tumor](https://github.com/rdleonhard/great-tumor) |
+| 4 | Prokaryotes expand and adapt on the new food source | [The Great Flourishing](https://github.com/rdleonhard/great-flourishing) |
+| 5 | Two lineages break off the first one | [The Jelly Trees and the Algae](https://github.com/rdleonhard/jelly-trees) |
+| **6** | **Red algae become a universal pressure: an explosion of adaptations, two freezes, and the death of the first lineage** | **The Red Dread (here)** |
 
 ## The conjecture in plain words
 

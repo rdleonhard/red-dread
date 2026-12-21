@@ -230,6 +230,12 @@ So the enzymes have no measured date, and on these figures carrageenan itself ma
 - **Every animal needs bromine.** Bromide is "a required cofactor" for the cross-links in the collagen sheet that underlies animal tissues, and "bromine is an essential trace element for all animals" ([McCall et al. 2014](https://doi.org/10.1016/j.cell.2014.05.009)). With iodine in thyroid hormone, noted above, that makes two elements central to the red alga's chemistry on which animal bodies depend.
 - **Not found.** I know of no animal that stings red algae, and of no animal that makes a carrageenan enzyme itself. In the cases above the digesting is done by bacteria in the gut.
 
+*Three further lookups by Claude at the author's request, 21 December 2026.*
+
+- **Whether the sea hare's gut bacteria carry the red-algal enzymes: not found.** The nearest study shows that the gut bacteria of a sea hare carry genes for digesting a sugar of brown seaweeds, and that the set of genes shifts with what the animal is fed ([Ito et al. 2019](https://doi.org/10.1038/s41598-018-38356-y)). I found no report on enzymes for agar or carrageenan in sea hare gut bacteria.
+- **The purple dye of antiquity comes from a different mollusc, and it is a bromine compound.** Tyrian purple is taken from the glands of murex snails, and its colouring components include "6,6'-dibromoindigotin" ([Vasileiadou, Karapanagiotis & Zotou 2016](https://doi.org/10.1016/j.chroma.2016.04.046)). How the snail makes it "is not currently known". Bacteria cultured from the dye gland of one such snail carry a bromine-handling enzyme and can make the dye's brominated precursor, which "supports a potential role for symbiotic *Bacillus* spp. in the biosynthesis of Tyrian purple" ([Ngangbam et al. 2019](https://doi.org/10.3390/md17050264)).
+- **The first fossils of sea hares: no date found.** Sea slugs as a group have "a poor fossil record" because their shells are reduced or lost, and a molecular clock places the change from snails to slugs in the Paleozoic ([Medina et al. 2011](https://doi.org/10.1016/j.margen.2010.12.006)).
+
 **Tests for the virus account†.** *Proposed by Claude from the author's statement above.*
 
 1. *The crew makes the defence.* Grow a chemically defended red alga without its inherited bacteria. *Prediction:* it stops making its defence compounds. *Counts against it:* it makes them as before.
@@ -342,14 +348,17 @@ The claims are the author's. Claude, Anthropic's AI model, wrote the sections he
 - Hehemann JH et al. (2010). *Nature* 464: 908–912. [10.1038/nature08937](https://doi.org/10.1038/nature08937)
 - Heiman CM et al. (2023). *Frontiers in Microbiology* 14: 1264877. [10.3389/fmicb.2023.1264877](https://doi.org/10.3389/fmicb.2023.1264877)
 - Heyland A, Moroz LL (2005). *Journal of Experimental Biology* 208: 4355–4361. [10.1242/jeb.01877](https://doi.org/10.1242/jeb.01877)
+- Ito M, Watanabe K, Maruyama T, Mori T et al. (2019). *Scientific Reports* 9: 2129. [10.1038/s41598-018-38356-y](https://doi.org/10.1038/s41598-018-38356-y)
 - Jahn MT et al. (2019). *Cell Host & Microbe* 26: 542–550. [10.1016/j.chom.2019.08.019](https://doi.org/10.1016/j.chom.2019.08.019)
 - Kamio M, Nguyen L, Yaldiz S, Derby CD (2010). *Chemistry & Biodiversity* 7: 1183–1197. [10.1002/cbdv.201000006](https://doi.org/10.1002/cbdv.201000006)
 - Kanaya HJ et al. (2020). *Science Advances*. [10.1126/sciadv.abb9415](https://doi.org/10.1126/sciadv.abb9415)
 - Lang AS, Zhaxybayeva O, Beatty JT (2012). *Nature Reviews Microbiology* 10: 472–482. [10.1038/nrmicro2802](https://doi.org/10.1038/nrmicro2802)
 - Manefield M et al. (1999). *Microbiology* 145: 283–291. [10.1099/13500872-145-2-283](https://doi.org/10.1099/13500872-145-2-283)
 - McCall AS et al. (2014). *Cell* 157: 1380–1392. [10.1016/j.cell.2014.05.009](https://doi.org/10.1016/j.cell.2014.05.009)
+- Medina M et al. (2011). *Marine Genomics* 4: 51–59. [10.1016/j.margen.2010.12.006](https://doi.org/10.1016/j.margen.2010.12.006)
 - Nagasaka M et al. (2023). *Chemistry & Biodiversity* 20: e202300791. [10.1002/cbdv.202300791](https://doi.org/10.1002/cbdv.202300791)
 - Nath RD et al. (2017). *Current Biology* 27(19): 2984–2990. [10.1016/j.cub.2017.08.014](https://doi.org/10.1016/j.cub.2017.08.014)
+- Ngangbam AK et al. (2019). *Marine Drugs* 17(5): 264. [10.3390/md17050264](https://doi.org/10.3390/md17050264)
 - Pan R et al. (2023). *Frontiers in Psychiatry* 14: 1200350. [10.3389/fpsyt.2023.1200350](https://doi.org/10.3389/fpsyt.2023.1200350)
 - Rasher DB, Hay ME (2010). *PNAS* 107(21): 9683–9688. [10.1073/pnas.0912095107](https://doi.org/10.1073/pnas.0912095107)
 - Sarris PF, Ladoukakis ED, Panopoulos NJ, Scoulica EV (2014). *Genome Biology and Evolution* 6(7): 1739–1747. [10.1093/gbe/evu136](https://doi.org/10.1093/gbe/evu136)
@@ -359,6 +368,7 @@ The claims are the author's. Claude, Anthropic's AI model, wrote the sections he
 - Tebben J et al. (2015). *Scientific Reports* 5: 10803. [10.1038/srep10803](https://doi.org/10.1038/srep10803)
 - Tingley JP et al. (2026). *Nature Communications* 17: 4237. [10.1038/s41467-026-70776-7](https://doi.org/10.1038/s41467-026-70776-7)
 - Tosches MA et al. (2014). *Cell* 159: 46–57. [10.1016/j.cell.2014.07.042](https://doi.org/10.1016/j.cell.2014.07.042)
+- Vasileiadou A, Karapanagiotis I, Zotou A (2016). *Journal of Chromatography A* 1448: 67–72. [10.1016/j.chroma.2016.04.046](https://doi.org/10.1016/j.chroma.2016.04.046)
 - Vorster AP, Krishnan HC, Cirelli C, Lyons LC (2014). *Sleep* 37: 1453–1463. [10.5665/sleep.3992](https://doi.org/10.5665/sleep.3992)
 - Weinberger F et al. (2007). *Journal of Experimental Botany* 58(15–16): 4365–4372. [10.1093/jxb/erm303](https://doi.org/10.1093/jxb/erm303)
 - Yang EC, Boo SM, Bhattacharya D, Saunders GW et al. (2016). *Scientific Reports* 6: 21361. [10.1038/srep21361](https://doi.org/10.1038/srep21361)

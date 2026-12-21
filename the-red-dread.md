@@ -215,6 +215,12 @@ So the tool is far older than the period, and *Pseudoalteromonas* holds its copy
 
 So the enzymes have no measured date, and on these figures carrageenan itself may be younger than the period: its makers appear after the glaciations and about the start of the Cambrian. Enzymes for the older wall sugars of red algae, such as porphyran, are the ones whose date would bear on the period.
 
+*Added 21 December 2026, the author, in his own words:* "Yeah, so maybe the enzyme is similar to sleep in its bottle neck adaptions to the red dread. Seems like an odd thing to [have] for non-seaweed eating animals. ... Anyway, I'd like to know where the enzyme came from. Was it feeding on something else, then [hopped] to red algae?"
+
+*Claude's answer from the sources above.* On the published account, yes. One kind of carrageenan enzyme arose by duplication from an enzyme for laminarin-type sugars (Barbeyron et al. 1998), so a copy of an older feeding enzyme was turned to the wall sugars of red algae. Sugars of that older type are made by many eukaryotes, which I state from general knowledge; if so, the ancestor was already feeding on eukaryotes, and this enzyme family is a candidate for test 2 of [The Great Flourishing](https://github.com/rdleonhard/great-flourishing). The origin of the unrelated family is not known to me.
+
+*On the author's question about goitre, the same day.* A goitre is an enlarged thyroid gland, and iodine deficiency is its classic cause; goitre is one of the standard measures of a population's iodine supply ([Zimmermann 2009](https://doi.org/10.1210/er.2009-0011)). I found nothing linking goitre to the carrageenan enzyme or to gut bacteria. The published link between the thyroid and algae is iodine. Thyroid hormones are "built from tyrosine and iodine", and one proposal holds that "exogenous sources of TH (from food) may have been ancestral", with animals later evolving to make their own ([Heyland & Moroz 2005](https://doi.org/10.1242/jeb.01877)). The red alga in this section defends itself with iodine and bromine chemistry (Weinberger et al. 2007).
+
 **Tests for the virus account†.** *Proposed by Claude from the author's statement above.*
 
 1. *The crew makes the defence.* Grow a chemically defended red alga without its inherited bacteria. *Prediction:* it stops making its defence compounds. *Counts against it:* it makes them as before.
@@ -294,6 +300,7 @@ I use these terms in my own notes. I record them here with the date, 20 December
 - That viruses of bacteria are about as old as bacteria, and that the second Cryogenian glaciation ended about 635 million years ago and the Cambrian began about 539 million years ago (section 6).
 - That the relatives of *Ruegeria* are well-known makers of virus-like gene transfer particles, and that sponges are among the oldest animal groups (section 6).
 - That carrageenan is made only by seaweeds of one subclass of red algae (section 6).
+- That laminarin-type sugars are made by many eukaryotes (section 6).
 
 ## How this was made
 
@@ -324,6 +331,7 @@ The claims are the author's. Claude, Anthropic's AI model, wrote the sections he
 - Hatfield BM et al. (2023). *PNAS* 120(38): e2309632120. [10.1073/pnas.2309632120](https://doi.org/10.1073/pnas.2309632120)
 - Hehemann JH et al. (2010). *Nature* 464: 908–912. [10.1038/nature08937](https://doi.org/10.1038/nature08937)
 - Heiman CM et al. (2023). *Frontiers in Microbiology* 14: 1264877. [10.3389/fmicb.2023.1264877](https://doi.org/10.3389/fmicb.2023.1264877)
+- Heyland A, Moroz LL (2005). *Journal of Experimental Biology* 208: 4355–4361. [10.1242/jeb.01877](https://doi.org/10.1242/jeb.01877)
 - Jahn MT et al. (2019). *Cell Host & Microbe* 26: 542–550. [10.1016/j.chom.2019.08.019](https://doi.org/10.1016/j.chom.2019.08.019)
 - Kanaya HJ et al. (2020). *Science Advances*. [10.1126/sciadv.abb9415](https://doi.org/10.1126/sciadv.abb9415)
 - Lang AS, Zhaxybayeva O, Beatty JT (2012). *Nature Reviews Microbiology* 10: 472–482. [10.1038/nrmicro2802](https://doi.org/10.1038/nrmicro2802)
@@ -342,4 +350,5 @@ The claims are the author's. Claude, Anthropic's AI model, wrote the sections he
 - Yang EC, Boo SM, Bhattacharya D, Saunders GW et al. (2016). *Scientific Reports* 6: 21361. [10.1038/srep21361](https://doi.org/10.1038/srep21361)
 - Zan J et al. (2019). *Science* 364(6445): eaaw6732. [10.1126/science.aaw6732](https://doi.org/10.1126/science.aaw6732)
 - Zhao J et al. (2012). *Journal of Athletic Training* 47: 673–678. [10.4085/1062-6050-47.6.08](https://doi.org/10.4085/1062-6050-47.6.08)
+- Zimmermann MB (2009). *Endocrine Reviews* 30: 376–408. [10.1210/er.2009-0011](https://doi.org/10.1210/er.2009-0011)
 - Zumberge JA, Rocher D, Love GD (2020). *Geobiology* 18(3): 326–347. [10.1111/gbi.12378](https://doi.org/10.1111/gbi.12378)

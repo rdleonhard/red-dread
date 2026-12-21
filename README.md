@@ -10,6 +10,7 @@ Robert Donald Leonhard, J.D., LL.M.
 [![Stage 3: The Great Tumor](https://img.shields.io/badge/stage%203-The%20Great%20Tumor-8a8f98)](https://github.com/rdleonhard/great-tumor)
 [![Stage 4: The Great Flourishing](https://img.shields.io/badge/stage%204-The%20Great%20Flourishing-8a8f98)](https://github.com/rdleonhard/great-flourishing)
 [![Stage 5: The Jelly Trees and the Algae](https://img.shields.io/badge/stage%205-The%20Jelly%20Trees-8a8f98)](https://github.com/rdleonhard/jelly-trees)
+[![Stage 7: After the Red Dread](https://img.shields.io/badge/stage%207-After%20the%20Red%20Dread-8a8f98)](https://github.com/rdleonhard/after-the-red-dread)
 
 > **This is a conjecture. It has not been tested, and its author cannot test it.** It is neither proven nor disproven. It is published with the objections to it printed beside each claim.
 
@@ -17,7 +18,7 @@ Robert Donald Leonhard, J.D., LL.M.
 
 ## Where this sits
 
-Leonhard sets out the history of complex life as a sequence of six stages. This repository is stage 6.
+Leonhard sets out the history of complex life as a sequence of seven stages. This repository is stage 6.
 
 | Stage | What happens | Where it is argued |
 |---|---|---|
@@ -27,6 +28,7 @@ Leonhard sets out the history of complex life as a sequence of six stages. This 
 | 4 | Prokaryotes expand and adapt on the new food source | [The Great Flourishing](https://github.com/rdleonhard/great-flourishing) |
 | 5 | Two lineages break off the first one | [The Jelly Trees and the Algae](https://github.com/rdleonhard/jelly-trees) |
 | **6** | **Red algae become a universal pressure: an explosion of adaptations, two freezes (the Cryogenian glaciations), and the death of the first lineage** | **The Red Dread (here)** |
+| 7 | A virus destroys the red algae's inherited bacteria; the gut, the immune response and the first grazing and swimming animals follow | [After the Red Dread](https://github.com/rdleonhard/after-the-red-dread) |
 
 ## The conjecture in plain words
 
@@ -53,6 +55,8 @@ This is Leonhard's conjecture about red algae and animals. It starts from his [G
 | 5 | Colour discrimination originated in prokaryotes; red came first in animals | Not yet tested against the gene tree of animal visual pigments |
 | 6 | Red algal dominance contributed to glaciation, which ended it | Held loosely; timing fits for red algae, cause is not shown |
 | 7 | Red algae consumed the first multicellular eukaryote to extinction, then declined; coral reefs are a contender for its remains | Speculation, added briefly. An older eukaryotic signal does give way when red algae rise, about 800 million years ago, but nothing yet ties it to the first lineage, and no decline of red algae is documented |
+
+How the period ended, and what came out of it, is stage 7: [After the Red Dread](https://github.com/rdleonhard/after-the-red-dread).
 
 Sources, and a list of the statements that still lack one, are in [the paper](the-red-dread.md).
 

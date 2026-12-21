@@ -83,9 +83,18 @@ Two points on timing, one each way. The disagreement the author lists against hi
 
 *Counts against it so far:* melatonin tracks darkness in every organism tested, and nightfall alone could explain a universal night signal. In one human trial red light before sleep raised alertness ([Pan et al. 2023](https://doi.org/10.3389/fpsyt.2023.1200350)). A smaller trial found that red light raised serum melatonin ([Zhao et al. 2012](https://doi.org/10.4085/1062-6050-47.6.08)).
 
+*Added 20 December 2026, in my own words:* "Then with the Red Dread we'd find another prediction: that sleep was created at that bottleneck as a method of communicating to the hull that it needed to immediately cease all activity and sink downward in order to avoid total death. I'd be interested at what point the red algae released its toxins. If the jelly bumps up against it would that do it? Or maybe it's a second pump to avoid false positives, like the fly trap uses. The Red Algae wouldn't want to waste its toxins on a false alarm. So you tell all the yukes to sleep and STFU. But this also could suffer from false positives, where anything you bump into ruins the ascension, possibly resulting in starvation."
+
+*What has been published on the question of when the toxin is delivered. This summary is Claude's.*
+
+- **In living reefs, contact is enough.** When grazers were kept away, "approximately 40 to 70% of common seaweeds cause bleaching and death of coral tissue when in direct contact". The damage "was limited to areas of direct contact", and the authors conclude the compounds are "lipid-soluble metabolites transferred via direct contact" ([Rasher & Hay 2010](https://doi.org/10.1073/pnas.0912095107)). Corals are relatives of jellyfish. The study covers seaweeds of several kinds, not red algae alone.
+- **A red alga does step up its chemistry on a signal, and the signal is chemical.** One red seaweed, given fragments of its own cell-wall sugar, increased its output of bromine compounds "by a factor of eight" ([Weinberger et al. 2007](https://doi.org/10.1093/jxb/erm303)). Fragments of the wall are what an alga would meet when something is digesting it. The response described is against microbes.
+
 ### Claude's pushback
 
 This is the strongest section, because it names a result that would count against it. Three limits on what a positive result would show. It would show that microbes mediate a red-light response in one living animal today, not that sleep began that way. Germ-free animals are often unwell in ways that change behaviour, so the restored-microbiota arm carries the whole comparison and needs a control in which unrelated bacteria are returned. And the published proposal for where melatonin synthesis came from traces it to the ancestors of mitochondria and chloroplasts ([Tan et al. 2013](https://doi.org/10.1111/jpi.12026)), which Leonhard has ruled do not count as the editor; the claim here needs a later, separate bacterial source.
+
+*Added 20 December 2026.* On the published evidence the alga does not need to release anything when touched: the compounds sit on its surface. The whole cost of a false alarm then falls on the animal, which is the author's point about starvation, and it is a reason to expect pressure for a warning that works before contact. Both papers describe living organisms. Neither shows what red algae did 800 million years ago.
 
 ### Leonhard's response
 
@@ -117,9 +126,15 @@ The standard explanation needs no overlying organism: water itself absorbs red l
 
 *Background:* a single cyanobacterial cell focuses light as a lens and steers by the image ([Schuergers et al. 2016](https://doi.org/10.7554/eLife.12620)). A deep-sea dragonfish extends its red sensitivity with derivatives of bacteriochlorophyll in its retina ([Douglas et al. 1999](https://doi.org/10.1016/s0042-6989(98)00332-0)).
 
+*Added 20 December 2026, in my own words:* "So there became an innovation, the pros with primitive eyes that could tell you if the bump was a false alarm. Then, maybe through a fallen or captured cyano, which might have also been the first eye used, the ability to see red became the prime innovator of its time, as it allowed far fewer false positives, then avoidance maneuvers, etc. This innovation became so important, it was scaled upward to the jelly hull."
+
+*Background, added the same day:* in some single-celled dinoflagellates an eye-like structure with "analogues to a cornea, lens, iris, and retina" is "built from pre-existing organelles", with "a retinal body made of anastomosing plastids" that "originated through an ancient endosymbiosis with a red alga" ([Gavelis et al. 2015](https://doi.org/10.1038/nature14593)).
+
 ### Claude's pushback
 
 Neither background paper bears on what came first. The cyanobacterium senses the direction of light, which is not telling colours apart, and the dragonfish is a late deep-sea specialist. The second sentence, though, is a prediction that a gene tree can decide: if the earliest split among animal visual pigments is not the long-wavelength one, it fails. Animal visual pigments are generally held to be an animal gene family unrelated to the light-driven pumps of microbes; I state that from general knowledge and have not pinned it to a source here, and it is the fact this claim has to get past.
+
+*Added 20 December 2026.* The dinoflagellate eye shows that an eye can be assembled from a captured light-harvesting partner, which is the route the author proposes. It is in a single cell, not an animal, and the captured partner is a plastid, which the author has ruled does not count as the editor; whether a captured cyanobacterium used as an eye falls under that ruling is his to say. Two difficulties for red in particular. Sea water absorbs red light within the first few metres, which I state from general knowledge, so seeing red could only warn an animal near the surface. And the box jellyfish in section 3, a living jelly with eyes, has one visual pigment peaking near 500 nm and does not see red.
 
 ### Leonhard's response
 
@@ -196,6 +211,7 @@ I use these terms in my own notes. I record them here with the date, 20 December
 - Water absorbs red light within the first metres, leaving blue and green at depth (section 4).
 - Animal visual pigments are unrelated to microbial light-driven pumps (section 5).
 - That reef mineral is laid down by living corals and coralline red algae, and that today's reef-building corals are geologically young (section 7).
+- That sea water absorbs red light within the first few metres (section 5).
 
 ## How this was made
 
@@ -211,6 +227,7 @@ The claims are the author's. Claude, Anthropic's AI model, wrote the sections he
 - Douglas RH et al. (1999). *Vision Research* 39: 2817–2832. [10.1016/s0042-6989(98)00332-0](https://doi.org/10.1016/s0042-6989(98)00332-0)
 - Freese JM, Lane CE (2017). *Molecular and Biochemical Parasitology* 214: 105–111. [10.1016/j.molbiopara.2017.04.006](https://doi.org/10.1016/j.molbiopara.2017.04.006)
 - Garm A et al. (2007). *Journal of Comparative Physiology A* 193: 547–557. [10.1007/s00359-007-0211-4](https://doi.org/10.1007/s00359-007-0211-4)
+- Gavelis GS et al. (2015). *Nature* 523: 204–207. [10.1038/nature14593](https://doi.org/10.1038/nature14593)
 - Hatfield BM et al. (2023). *PNAS* 120(38): e2309632120. [10.1073/pnas.2309632120](https://doi.org/10.1073/pnas.2309632120)
 - Kanaya HJ et al. (2020). *Science Advances*. [10.1126/sciadv.abb9415](https://doi.org/10.1126/sciadv.abb9415)
 - Pan R et al. (2023). *Frontiers in Psychiatry* 14: 1200350. [10.3389/fpsyt.2023.1200350](https://doi.org/10.3389/fpsyt.2023.1200350)
@@ -220,3 +237,5 @@ The claims are the author's. Claude, Anthropic's AI model, wrote the sections he
 - Tosches MA et al. (2014). *Cell* 159: 46–57. [10.1016/j.cell.2014.07.042](https://doi.org/10.1016/j.cell.2014.07.042)
 - Zhao J et al. (2012). *Journal of Athletic Training* 47: 673–678. [10.4085/1062-6050-47.6.08](https://doi.org/10.4085/1062-6050-47.6.08)
 - Zumberge JA, Rocher D, Love GD (2020). *Geobiology* 18(3): 326–347. [10.1111/gbi.12378](https://doi.org/10.1111/gbi.12378)
+- Rasher DB, Hay ME (2010). *PNAS* 107(21): 9683–9688. [10.1073/pnas.0912095107](https://doi.org/10.1073/pnas.0912095107)
+- Weinberger F et al. (2007). *Journal of Experimental Botany* 58(15–16): 4365–4372. [10.1093/jxb/erm303](https://doi.org/10.1093/jxb/erm303)

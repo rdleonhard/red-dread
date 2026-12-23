@@ -32,6 +32,26 @@ I set out the history of complex life as a sequence of seven stages. This paper 
 
 ---
 
+## Contents
+
+| | |
+| --- | --- |
+| **1** | [The premise this rests on](#1-the-premise-this-rests-on) |
+| **2** | [The claim: universal exposure to red algae](#2-the-claim-universal-exposure-to-red-algae) |
+| **3** | [Sleep](#3-sleep) |
+| **4** | [Why red algae are red](#4-why-red-algae-are-red) |
+| **5** | [Colour discrimination](#5-colour-discrimination) |
+| **6** | [Glaciation](#6-glaciation) |
+| **7** | [How the first multicellular lineage ended](#7-how-the-first-multicellular-lineage-ended) |
+| **8** | [What would count against the whole](#8-what-would-count-against-the-whole) |
+| | [My shorthand](#my-shorthand) |
+| | [Stated from general knowledge, not yet sourced](#stated-from-general-knowledge-not-yet-sourced) |
+| | [References](#references) |
+
+Each numbered section is laid out the same way: my view, then what has been published that bears on it, then Claude's pushback, then my response.
+
+---
+
 ## 1. The premise this rests on
 
 A multicellular eukaryote cannot originate a major adaptation on its own. Heritable novelty in multicellular eukaryotes is supplied by prokaryotes that are transmitted vertically with the host germline. I call the prokaryote that does this the editor.

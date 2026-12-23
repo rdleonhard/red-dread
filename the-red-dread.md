@@ -65,6 +65,10 @@ That is the Ghostwriter conjecture. It is argued, with its thirteen hypotheses, 
 
 *Further reasons to scatter the male cells, suggested by Claude at my request†:* a male cell is far smaller than an egg, so many more patches can be seeded for the same food; and each patch meets different conditions and different free-living prokaryotes, so the cells that return have been tested in different places.
 
+*Added later on 22 December 2026, in my own words. "The Apothecary" is my name for what the crew of the Dread became:* "The Dread crew becomes the Apothecary, collecting all the poisons and poisoners to drop on those who dare to ascend into our waters. We fly the red flag, one that causes terror in all who behold. We know that intuitively, not just because it's the color of blood, which itself might be an adaption to tell potential predators to keep away from the Dread. We see it and it means 'stop'. It rained hell down below, and its crew to this day is the best poisoner, what we now call the Apothecary went on to poison the world."
+
+*Published work that bears on this, gathered by Claude at my direction:* the nerve poison domoic acid, the cause of amnesic shellfish poisoning, was first isolated from a red seaweed. That seaweed carries the genes for making it as a cluster, arranged in the same order as the cluster in diatoms, a distantly related group of algae, and the authors read this as a complex evolutionary history for the toxin ([Steele et al. 2022](https://doi.org/10.1073/pnas.2117407119)).
+
 ### Claude's pushback
 
 The failure condition for the first claim is one the rock record cannot deliver: nobody can show that a lineage went seven hundred million years without meeting a red alga. As written the claim is safe from the evidence, which is a weakness, not a strength. The losable part is its consequences: a named innovation, in a named lineage, with a stated reason it must be a response to red algae and a result that would show it is not. Section 3 is the one place the paper does this. The induced-release test is a clean experiment and can be run as stated; it tests present-day behaviour of the alga and says nothing about the Tonian.
@@ -288,6 +292,7 @@ The claims are the author's. Claude, Anthropic's AI model, wrote the sections he
 - Rivera AS et al. (2012). *Journal of Experimental Biology* 215(8): 1278–1286. [10.1242/jeb.067140](https://doi.org/10.1242/jeb.067140)
 - Schuergers N et al. (2016). *eLife*. [10.7554/eLife.12620](https://doi.org/10.7554/eLife.12620)
 - Speijer D, Lukeš J, Eliáš M (2015). *PNAS* 112(29): 8827–8834. [10.1073/pnas.1501725112](https://doi.org/10.1073/pnas.1501725112)
+- Steele TS et al. (2022). *PNAS* 119(6): e2117407119. [10.1073/pnas.2117407119](https://doi.org/10.1073/pnas.2117407119)
 - Tan DX et al. (2013). *Journal of Pineal Research* 54: 127–138. [10.1111/jpi.12026](https://doi.org/10.1111/jpi.12026)
 - Tebben J et al. (2015). *Scientific Reports* 5: 10803. [10.1038/srep10803](https://doi.org/10.1038/srep10803)
 - Tosches MA et al. (2014). *Cell* 159: 46–57. [10.1016/j.cell.2014.07.042](https://doi.org/10.1016/j.cell.2014.07.042)

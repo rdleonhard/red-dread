@@ -120,6 +120,26 @@ Two points on timing, one each way. The disagreement the author lists against hi
 
 *Background. This summary is Claude's.* Corals carry "an ancient family of blue-light-sensing photoreceptors" tied to the timing of spawning ([Levy et al. 2007](https://doi.org/10.1126/science.1145432)), and a sponge larva steers by light through a receptor of the same family ([Rivera et al. 2012](https://doi.org/10.1242/jeb.067140)). That blue light reaches deepest in clear sea water I state from general knowledge. An ordinary explanation is on offer: blue is the light there is at depth, so any animal of the open sea would be tuned to it whether or not red algae were overhead.
 
+*Added 23 December 2026, in my own words. "Ghostwriter" here is the inherited bacterium that I hold does the editing:* "I think through the evolution of complex life, we'd see the ghostwriter more and more enter a safe place, learning how to control things when it needs to. I'd think the semi-autonomous nervous system would be his main domain. So we'd see a little cave hideout through time. It very clearly was nestled in the brain area. Where was it before? Or was it always there since the jellies, Ros, Pho? It eventually segregated itself from the rest of the crew, but how did it communicate prior to the nervous system? Through chemicals? Which chemicals? Melatonin was its first trick. How did it make that? How do jellies make it?"
+
+*Published work that bears on this, gathered by Claude at my direction and offered in support. None of these papers proposes an inherited bacterium that directs its host.*
+
+**Where melatonin comes from.**
+
+- **Bacteria make it.** A purple bacterium and the cyanobacteria both synthesise melatonin, and one published hypothesis holds that the ability was carried into eukaryotes by the bacteria that became mitochondria and chloroplasts ([Tan et al. 2013](https://doi.org/10.1111/jpi.12026)).
+- **The enzyme that times it looks bacterial.** The enzyme that generates the daily rhythm of melatonin in vertebrates has recognisable relatives in bacteria and fungi and in no other eukaryotes except green algae and the lancelet. Its authors find this consistent with transfer of the gene from bacteria into those groups, the line leading to vertebrates among them ([Coon & Klein 2006](https://doi.org/10.1016/j.mce.2006.03.039)).
+- **It is made from serotonin, and bacteria regulate serotonin.** Melatonin is built from the amino acid tryptophan by way of serotonin; that is from general knowledge and is not sourced. In mice, particular gut bacteria raise the host's production of serotonin ([Yano et al. 2015](https://doi.org/10.1016/j.cell.2015.02.047)).
+
+**How a jelly makes it.**
+
+- In a sea anemone, melatonin rises and falls with the day, the first and last enzymes of the pathway are active and follow the same rhythm, and melatonin given to animals kept in the dark restarts their clock genes ([Peres et al. 2014](https://doi.org/10.1186/2041-9139-5-26)). Which enzyme carries out the middle step in these animals has not been looked up.
+
+**Signals before and around the first nerves.**
+
+- **Without nerves.** A sponge has no nervous system and coordinates its movements with glutamate, GABA and nitric oxide ([Elliott & Leys 2010](https://doi.org/10.1242/jeb.039859)).
+- **Bacteria set the rhythm of a brainless animal.** *Hydra* raised without bacteria contracts far less often and less regularly, and returning its bacteria partly restores the rhythm. The authors point to a soluble molecule from the bacteria acting on the pacemaker cells ([Murillo-Rincon et al. 2017](https://doi.org/10.1038/s41598-017-16191-x)).
+- **A published proposal ties the first nerves to bacteria.** In *Hydra* the nervous system is involved in controlling the resident bacteria, the bacteria affect behaviour by acting directly on receptors of the nerve cells, and the authors suggest this bears on what the nervous system first arose to do ([Klimovich & Bosch 2018](https://doi.org/10.1002/bies.201800060)).
+
 ### Claude's pushback
 
 This is the strongest section, because it names a result that would count against it. Three limits on what a positive result would show. It would show that microbes mediate a red-light response in one living animal today, not that sleep began that way. Germ-free animals are often unwell in ways that change behaviour, so the restored-microbiota arm carries the whole comparison and needs a control in which unrelated bacteria are returned. And the published proposal for where melatonin synthesis came from traces it to the ancestors of mitochondria and chloroplasts ([Tan et al. 2013](https://doi.org/10.1111/jpi.12026)), which Leonhard has ruled do not count as the editor; the claim here needs a later, separate bacterial source.
@@ -271,7 +291,9 @@ The claims are the author's. Claude, Anthropic's AI model, wrote the sections he
 - Brocks JJ et al. (2017). *Nature* 548: 578–581. [10.1038/nature23457](https://doi.org/10.1038/nature23457)
 - Brocks JJ et al. (2023). *Nature* 618: 767–773. [10.1038/s41586-023-06170-w](https://doi.org/10.1038/s41586-023-06170-w)
 - Coates MM et al. (2006). *Journal of Experimental Biology* 209: 3758–3765. [10.1242/jeb.02431](https://doi.org/10.1242/jeb.02431)
+- Coon SL, Klein DC (2006). *Molecular and Cellular Endocrinology* 252: 2–10. [10.1016/j.mce.2006.03.039](https://doi.org/10.1016/j.mce.2006.03.039)
 - Douglas RH et al. (1999). *Vision Research* 39: 2817–2832. [10.1016/s0042-6989(98)00332-0](https://doi.org/10.1016/s0042-6989(98)00332-0)
+- Elliott GR, Leys SP (2010). *Journal of Experimental Biology* 213: 2310–2321. [10.1242/jeb.039859](https://doi.org/10.1242/jeb.039859)
 - Freese JM, Lane CE (2017). *Molecular and Biochemical Parasitology* 214: 105–111. [10.1016/j.molbiopara.2017.04.006](https://doi.org/10.1016/j.molbiopara.2017.04.006)
 - Fédry J et al. (2017). *Cell* 168: 904–915. [10.1016/j.cell.2017.01.024](https://doi.org/10.1016/j.cell.2017.01.024)
 - Garm A et al. (2007). *Journal of Comparative Physiology A* 193: 547–557. [10.1007/s00359-007-0211-4](https://doi.org/10.1007/s00359-007-0211-4)
@@ -279,14 +301,17 @@ The claims are the author's. Claude, Anthropic's AI model, wrote the sections he
 - Haddock SHD, Dunn CW, Pugh PR, Schnitzler CE (2005). *Science* 309(5732): 263. [10.1126/science.1110441](https://doi.org/10.1126/science.1110441)
 - Hatfield BM et al. (2023). *PNAS* 120(38): e2309632120. [10.1073/pnas.2309632120](https://doi.org/10.1073/pnas.2309632120)
 - Kanaya HJ et al. (2020). *Science Advances*. [10.1126/sciadv.abb9415](https://doi.org/10.1126/sciadv.abb9415)
+- Klimovich AV, Bosch TCG (2018). *BioEssays* 40: e1800060. [10.1002/bies.201800060](https://doi.org/10.1002/bies.201800060)
 - Koludarov I et al. (2023). *BMC Biology* 21: 229. [10.1186/s12915-023-01656-5](https://doi.org/10.1186/s12915-023-01656-5)
 - Lavaut E, Guillemin ML, Colin S, Faure A, Coudret J, Destombe C, Valero M (2022). *Science* 377: 528–530. [10.1126/science.abo6661](https://doi.org/10.1126/science.abo6661)
 - Leclercq S et al. (2016). *PNAS* 113: 15036–15041. [10.1073/pnas.1608979113](https://doi.org/10.1073/pnas.1608979113)
 - Levy O et al. (2007). *Science* 318(5849): 467–470. [10.1126/science.1145432](https://doi.org/10.1126/science.1145432)
 - Moi D et al. (2022). *Nature Communications* 13: 3880. [10.1038/s41467-022-31564-1](https://doi.org/10.1038/s41467-022-31564-1)
+- Murillo-Rincon AP et al. (2017). *Scientific Reports* 7: 15937. [10.1038/s41598-017-16191-x](https://doi.org/10.1038/s41598-017-16191-x)
 - Nath RD et al. (2017). *Current Biology* 27(19): 2984–2990. [10.1016/j.cub.2017.08.014](https://doi.org/10.1016/j.cub.2017.08.014)
 - Nilsson DE, Pelger S (1994). *Proceedings of the Royal Society B* 256(1345): 53–58. [10.1098/rspb.1994.0048](https://doi.org/10.1098/rspb.1994.0048)
 - Pan R et al. (2023). *Frontiers in Psychiatry* 14: 1200350. [10.3389/fpsyt.2023.1200350](https://doi.org/10.3389/fpsyt.2023.1200350)
+- Peres R et al. (2014). *EvoDevo* 5: 26. [10.1186/2041-9139-5-26](https://doi.org/10.1186/2041-9139-5-26)
 - Picciani N et al. (2018). *Current Biology* 28(15): 2413–2419. [10.1016/j.cub.2018.05.055](https://doi.org/10.1016/j.cub.2018.05.055)
 - Rasher DB, Hay ME (2010). *PNAS* 107(21): 9683–9688. [10.1073/pnas.0912095107](https://doi.org/10.1073/pnas.0912095107)
 - Rivera AS et al. (2012). *Journal of Experimental Biology* 215(8): 1278–1286. [10.1242/jeb.067140](https://doi.org/10.1242/jeb.067140)
@@ -299,5 +324,6 @@ The claims are the author's. Claude, Anthropic's AI model, wrote the sections he
 - Undheim EAB, Jenner RA (2021). *Nature Communications* 12: 818. [10.1038/s41467-021-21093-8](https://doi.org/10.1038/s41467-021-21093-8)
 - Vasquez Kuntz KL et al. (2022). *Science Advances* 8(35): eabn0707. [10.1126/sciadv.abn0707](https://doi.org/10.1126/sciadv.abn0707)
 - Weinberger F et al. (2007). *Journal of Experimental Botany* 58(15–16): 4365–4372. [10.1093/jxb/erm303](https://doi.org/10.1093/jxb/erm303)
+- Yano JM et al. (2015). *Cell* 161: 264–276. [10.1016/j.cell.2015.02.047](https://doi.org/10.1016/j.cell.2015.02.047)
 - Zhao J et al. (2012). *Journal of Athletic Training* 47: 673–678. [10.4085/1062-6050-47.6.08](https://doi.org/10.4085/1062-6050-47.6.08)
 - Zumberge JA, Rocher D, Love GD (2020). *Geobiology* 18(3): 326–347. [10.1111/gbi.12378](https://doi.org/10.1111/gbi.12378)

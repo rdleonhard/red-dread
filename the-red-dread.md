@@ -54,6 +54,17 @@ That is the Ghostwriter conjecture. It is argued, with its thirteen hypotheses, 
 
 *Test†:* measure halogenated metabolite release from a red macroalga with and without an active animal beneath it.
 
+*Added 22 December 2026, in my own words, on the male and female cells of red algae and on what the Dread was. One sentence is omitted where marked. The background is in [The Great Flourishing](https://github.com/rdleonhard/great-flourishing), section 2:* "Yeah, okay that makes sense that the Tumor knows how to split itself since it does that to reproduce. So then what stops a split sperm from joining back together? Is that bacterial? It could also be a cancerous mutation. But, yeah, a creature bringing a sperm makes sense, like some kind of pollinator. Is that what the alga had that made it so dominant? Breeders? You mentioned that Red Alga had pros making its toxins for it. Question: are a bee's toxins bacterial? What we find, and what we expect to find, are Pros that end up very highly evolved. The editor pulls another trick, I'm sure of it, where he writes one of his servant pros into the DNA of the hull. … Yeah, that yolk thing is interesting too, like an MRE. So I wonder the different strategies here, where one could imagine pros burrowing and storing some of the rations for hard times. As the Great Tumor reduces, probably ripped apart and stored, we see these floating packages of jelly everywhere. As food sources get scarce, we see adaptions, including cytoplasm stored on a jelly and floating to the top, himself farmed like cattle. This itself brings predators. Cyto-equipped colonies did well, but it attracted danger from below. Something came up to feast on everything, including the food supply. We can see the perspective of the Red Crew better now. Distribute the supply of emergency rations so that they can't eat everything. Distribute the male sperm in patches that we can find later. Why? We only need one to get the cycle started again. It will merge with the egg and start copying the colony again. Also, we can eat the female eggs if we need to. I don't know, can you think of another reason? This has a strange effect, where the crews who survive guarding the male colonies rejoin the other colony and survive into the next generation, picking up other pros along the way, each with expertise. Eventually these male Red Crews become dangerous. Very dangerous. They are not Ros, who comes much later. They are the Dread. It is the closest thing to my example of a hull, where it's a ship that makes everything beneath it fear."
+
+*Published work that bears on this, gathered by Claude at my direction. None of these papers proposes the account above.*
+
+- **What makes two sex cells join.** The protein that fuses sex cells in many eukaryotes, HAP2, has the same structure as the fusion proteins of a class of viruses ([Fédry et al. 2017](https://doi.org/10.1016/j.cell.2017.01.024)), and related proteins have been found in archaea ([Moi et al. 2022](https://doi.org/10.1038/s41467-022-31564-1)). A bacterial origin has not been shown. In the organisms studied it is carried by one of the two kinds of sex cell only, which is why two of the same kind do not join; that last statement is from Claude's memory and is not sourced.
+- **An animal that carries the male cells of a red alga** is reported in [Lavaut et al. 2022](https://doi.org/10.1126/science.abo6661).
+- **Venoms.** The venom genes of bees arose mostly from the insects' own genes ([Koludarov et al. 2023](https://doi.org/10.1186/s12915-023-01656-5)). Centipede venoms took at least five gene families from bacteria and fungi in at least eight transfers, and three of the bacterial families are weapons that bacteria use on their own hosts ([Undheim & Jenner 2021](https://doi.org/10.1038/s41467-021-21093-8)).
+- **A bacterium written into its host's DNA.** In a pillbug, a large part of the genome of an inherited bacterium was transferred into the host's chromosomes and became a sex chromosome ([Leclercq et al. 2016](https://doi.org/10.1073/pnas.1608979113)).
+
+*Further reasons to scatter the male cells, suggested by Claude at my request†:* a male cell is far smaller than an egg, so many more patches can be seeded for the same food; and each patch meets different conditions and different free-living prokaryotes, so the cells that return have been tested in different places.
+
 ### Claude's pushback
 
 The failure condition for the first claim is one the rock record cannot deliver: nobody can show that a lineage went seven hundred million years without meeting a red alga. As written the claim is safe from the evidence, which is a weakness, not a strength. The losable part is its consequences: a named innovation, in a named lineage, with a stated reason it must be a response to red algae and a result that would show it is not. Section 3 is the one place the paper does this. The induced-release test is a clean experiment and can be run as stated; it tests present-day behaviour of the alga and says nothing about the Tonian.
@@ -258,12 +269,17 @@ The claims are the author's. Claude, Anthropic's AI model, wrote the sections he
 - Coates MM et al. (2006). *Journal of Experimental Biology* 209: 3758–3765. [10.1242/jeb.02431](https://doi.org/10.1242/jeb.02431)
 - Douglas RH et al. (1999). *Vision Research* 39: 2817–2832. [10.1016/s0042-6989(98)00332-0](https://doi.org/10.1016/s0042-6989(98)00332-0)
 - Freese JM, Lane CE (2017). *Molecular and Biochemical Parasitology* 214: 105–111. [10.1016/j.molbiopara.2017.04.006](https://doi.org/10.1016/j.molbiopara.2017.04.006)
+- Fédry J et al. (2017). *Cell* 168: 904–915. [10.1016/j.cell.2017.01.024](https://doi.org/10.1016/j.cell.2017.01.024)
 - Garm A et al. (2007). *Journal of Comparative Physiology A* 193: 547–557. [10.1007/s00359-007-0211-4](https://doi.org/10.1007/s00359-007-0211-4)
 - Gavelis GS et al. (2015). *Nature* 523: 204–207. [10.1038/nature14593](https://doi.org/10.1038/nature14593)
 - Haddock SHD, Dunn CW, Pugh PR, Schnitzler CE (2005). *Science* 309(5732): 263. [10.1126/science.1110441](https://doi.org/10.1126/science.1110441)
 - Hatfield BM et al. (2023). *PNAS* 120(38): e2309632120. [10.1073/pnas.2309632120](https://doi.org/10.1073/pnas.2309632120)
 - Kanaya HJ et al. (2020). *Science Advances*. [10.1126/sciadv.abb9415](https://doi.org/10.1126/sciadv.abb9415)
+- Koludarov I et al. (2023). *BMC Biology* 21: 229. [10.1186/s12915-023-01656-5](https://doi.org/10.1186/s12915-023-01656-5)
+- Lavaut E, Guillemin ML, Colin S, Faure A, Coudret J, Destombe C, Valero M (2022). *Science* 377: 528–530. [10.1126/science.abo6661](https://doi.org/10.1126/science.abo6661)
+- Leclercq S et al. (2016). *PNAS* 113: 15036–15041. [10.1073/pnas.1608979113](https://doi.org/10.1073/pnas.1608979113)
 - Levy O et al. (2007). *Science* 318(5849): 467–470. [10.1126/science.1145432](https://doi.org/10.1126/science.1145432)
+- Moi D et al. (2022). *Nature Communications* 13: 3880. [10.1038/s41467-022-31564-1](https://doi.org/10.1038/s41467-022-31564-1)
 - Nath RD et al. (2017). *Current Biology* 27(19): 2984–2990. [10.1016/j.cub.2017.08.014](https://doi.org/10.1016/j.cub.2017.08.014)
 - Nilsson DE, Pelger S (1994). *Proceedings of the Royal Society B* 256(1345): 53–58. [10.1098/rspb.1994.0048](https://doi.org/10.1098/rspb.1994.0048)
 - Pan R et al. (2023). *Frontiers in Psychiatry* 14: 1200350. [10.3389/fpsyt.2023.1200350](https://doi.org/10.3389/fpsyt.2023.1200350)
@@ -275,6 +291,7 @@ The claims are the author's. Claude, Anthropic's AI model, wrote the sections he
 - Tan DX et al. (2013). *Journal of Pineal Research* 54: 127–138. [10.1111/jpi.12026](https://doi.org/10.1111/jpi.12026)
 - Tebben J et al. (2015). *Scientific Reports* 5: 10803. [10.1038/srep10803](https://doi.org/10.1038/srep10803)
 - Tosches MA et al. (2014). *Cell* 159: 46–57. [10.1016/j.cell.2014.07.042](https://doi.org/10.1016/j.cell.2014.07.042)
+- Undheim EAB, Jenner RA (2021). *Nature Communications* 12: 818. [10.1038/s41467-021-21093-8](https://doi.org/10.1038/s41467-021-21093-8)
 - Vasquez Kuntz KL et al. (2022). *Science Advances* 8(35): eabn0707. [10.1126/sciadv.abn0707](https://doi.org/10.1126/sciadv.abn0707)
 - Weinberger F et al. (2007). *Journal of Experimental Botany* 58(15–16): 4365–4372. [10.1093/jxb/erm303](https://doi.org/10.1093/jxb/erm303)
 - Zhao J et al. (2012). *Journal of Athletic Training* 47: 673–678. [10.4085/1062-6050-47.6.08](https://doi.org/10.4085/1062-6050-47.6.08)

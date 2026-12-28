@@ -310,7 +310,7 @@ I use these terms in my own notes. I record them here with the date, 20 December
 | Red Crew | The inherited prokaryotes of the red algae. Added 28 December 2026, from the ruling of 24 December |
 | Alchemist | The animal lineage that went up to the red algae, attached and fed on them; set out in After the Red Dread |
 | Apothecary | The team of prokaryotes that made the poisons for the red algae. Settled by the author on 28 December 2026. A ruling of 24 December, recorded in the plan of his book in Claude's summary, had given the name to the crew of the lineage that faced the Dread; his statement of 28 December replaces it. The lineage that faced the Dread is the Alchemist |
-| Ros (Rosicrewship) | The lineage that came out of facing the Dread |
+| Rosicrewship, the Ros | The crew of the Alchemist. Settled by the author on 28 December 2026: "The Alchemist's crew is 'Rosicrewship', or 'Ros' for short." The name Ros is also used for the line of animals that carries it |
 | Pho | Every lineage that came through the Dread and does not descend from the Alchemist |
 | Crew | The vertically transmitted editing consortium |
 | Hull | The body of a multicellular host |

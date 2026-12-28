@@ -18,7 +18,7 @@ Robert Donald Leonhard, J.D., LL.M.
 
 > **Where the premise stands, 23 December 2026.** Since 3 October the author has asked Claude to find a published result that falsifies the Ghostwriter conjecture. Nothing found so far does, against the claim as he states it, and the test that would settle it has not been run. Every objection raised, including those of Claude's that were wrong or withdrawn, and the step in the argument Claude still does not accept, is in [the record](https://github.com/rdleonhard/ghostwriter-conjecture/blob/main/RECORD.md).
 
-> **The paper was repaired on 28 December 2026.** From 23 to 28 December the paper in this repository was unreadable from section 3 onward: a commit had sorted its lines into alphabetical order. It has been rebuilt from the last good version and nothing was lost. The same revision adds a note on the name Apothecary, which the author has used on different dates for the red algae's own crew and for the crew of the lineage that faced them. The paper's shorthand table gives each use with its date.
+> **The paper was repaired on 28 December 2026.** From 23 to 28 December the paper in this repository was unreadable from section 3 onward: a commit had sorted its lines into alphabetical order. It has been rebuilt from the last good version and nothing was lost. The same revision records the author's statement of 28 December settling a name: the Apothecary is the team that made the poisons for the red algae, and the lineage that faced them is the Alchemist.
 
 ## Where this sits
 

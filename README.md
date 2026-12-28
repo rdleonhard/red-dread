@@ -6,6 +6,7 @@ Robert Donald Leonhard, J.D., LL.M.
 
 [![Status: conjecture, untested](https://img.shields.io/badge/status-conjecture%2C%20untested-f47230)](the-red-dread.md)
 [![Read the paper](https://img.shields.io/badge/paper-read%20it-257de0)](the-red-dread.md)
+[![Watch the explainer](https://img.shields.io/badge/video-watch%20the%20explainer-d6336c)](https://youtu.be/gUTpkWmcR8Q)
 [![Premise: the Ghostwriter conjecture](https://img.shields.io/badge/premise-Ghostwriter%20conjecture-8a8f98)](https://github.com/rdleonhard/ghostwriter-conjecture)
 [![Stage 3: The Great Tumor](https://img.shields.io/badge/stage%203-The%20Great%20Tumor-8a8f98)](https://github.com/rdleonhard/great-tumor)
 [![Stage 4: The Great Flourishing](https://img.shields.io/badge/stage%204-The%20Great%20Flourishing-8a8f98)](https://github.com/rdleonhard/great-flourishing)
@@ -19,6 +20,12 @@ Robert Donald Leonhard, J.D., LL.M.
 > **Where the premise stands, 23 December 2026.** Since 3 October the author has asked Claude to find a published result that falsifies the Ghostwriter conjecture. Nothing found so far does, against the claim as he states it, and the test that would settle it has not been run. Every objection raised, including those of Claude's that were wrong or withdrawn, and the step in the argument Claude still does not accept, is in [the record](https://github.com/rdleonhard/ghostwriter-conjecture/blob/main/RECORD.md).
 
 > **The paper was repaired on 28 December 2026.** From 23 to 28 December the paper in this repository was unreadable from section 3 onward: a commit had sorted its lines into alphabetical order. It has been rebuilt from the last good version and nothing was lost. The same revision records the author's statement of 28 December settling a name: the Apothecary is the team that made the poisons for the red algae, and the lineage that faced them is the Alchemist.
+
+## The explainer video
+
+[![The Red Dread explainer video on YouTube](https://img.youtube.com/vi/gUTpkWmcR8Q/hqdefault.jpg)](https://youtu.be/gUTpkWmcR8Q)
+
+**[Watch The Red Dread on YouTube](https://youtu.be/gUTpkWmcR8Q)** (3½ minutes). A short cartoon of the author's account, made for biologists on 28 December 2026: the spread of red algae and their poisons, the two blows, sleep as a stop-and-sink order signalled by inherited bacteria with melatonin, red as the first colour told apart, blue light as the wake-up signal, the test on a box jellyfish, and the end of the Great Tumor. Lines that report published research carry a "Published" tag; everything else is the author's conjecture. The film leaves out the pushback, which is in [the paper](the-red-dread.md). It also leaves out glaciation, the pigments of red algae and the climb through the poisons; the climb has its own film, [The Layers of the Dread](https://youtu.be/cvFOd14ynE4). The narration is in [media/explainer-script.md](media/explainer-script.md), and the files that build the film are in [media/explainer](media/explainer/).
 
 ## Where this sits
 
@@ -97,6 +104,9 @@ Each section has three parts: **Leonhard's view**, then **Claude's pushback**, t
 the-red-dread.md       the paper: each claim, the pushback, and the author's response
 README.md              this page
 CITATION.cff           citation metadata
+media/explainer-script.md   narration of the explainer film
+media/the-red-dread.srt     captions for the explainer film
+media/explainer/       the files that build the film (on YouTube: https://youtu.be/gUTpkWmcR8Q)
 ```
 
 The premise is argued in a separate repository: [rdleonhard/ghostwriter-conjecture](https://github.com/rdleonhard/ghostwriter-conjecture). The claims were first put on the record there on 20 December 2026, in the [claims register](https://github.com/rdleonhard/ghostwriter-conjecture/blob/main/journal/2026-12-20-claims-register.md).

@@ -1,0 +1,538 @@
+{
+ "duration": 204.191,
+ "scenes": [
+  {
+   "name": "title",
+   "t0": 0,
+   "t1": 5.734,
+   "lines": [
+    {
+     "cap": "The Red Dread.",
+     "tag": null,
+     "t0": 1.6,
+     "t1": 2.408,
+     "gaps": []
+    },
+    {
+     "cap": "This is Leonhard's conjecture.",
+     "tag": null,
+     "t0": 2.908,
+     "t1": 4.484,
+     "gaps": []
+    }
+   ]
+  },
+  {
+   "name": "rise",
+   "t0": 5.734,
+   "t1": 33.339,
+   "lines": [
+    {
+     "cap": "Picture the sea when red algae spread across its surface.",
+     "tag": null,
+     "t0": 6.484,
+     "t1": 9.573,
+     "gaps": []
+    },
+    {
+     "cap": "Researchers have read molecules preserved in rock as a rise of red algae, 780 to 717 million years ago.",
+     "tag": "Published",
+     "t0": 10.273,
+     "t1": 18.069,
+     "gaps": [
+      [
+       14.107,
+       14.322
+      ]
+     ]
+    },
+    {
+     "cap": "With them came bacteria that made their poisons. Leonhard calls that team the Apothecary.",
+     "tag": null,
+     "t0": 18.869,
+     "t1": 23.892,
+     "gaps": [
+      [
+       21.421,
+       21.873
+      ]
+     ]
+    },
+    {
+     "cap": "Leonhard's claim is that every animal lineage met them. Each one adapted, or went extinct.",
+     "tag": null,
+     "t0": 24.692,
+     "t1": 30.262,
+     "gaps": [
+      [
+       27.41,
+       27.848
+      ],
+      [
+       28.874,
+       29.07
+      ]
+     ]
+    },
+    {
+     "cap": "He calls that time the Red Dread.",
+     "tag": null,
+     "t0": 30.962,
+     "t1": 32.689,
+     "gaps": []
+    }
+   ]
+  },
+  {
+   "name": "blows",
+   "t0": 33.339,
+   "t1": 60.253,
+   "lines": [
+    {
+     "cap": "Why go near? Leonhard thinks famine drove animals up, toward the surface.",
+     "tag": null,
+     "t0": 34.089,
+     "t1": 38.676,
+     "gaps": [
+      [
+       34.922,
+       35.361
+      ],
+      [
+       37.333,
+       37.616
+      ]
+     ]
+    },
+    {
+     "cap": "Researchers have found that many seaweeds today kill coral tissue where they touch it.",
+     "tag": "Published",
+     "t0": 39.476,
+     "t1": 43.98,
+     "gaps": []
+    },
+    {
+     "cap": "And a red seaweed, given fragments of its own cell wall, made eight times more of its bromine compounds.",
+     "tag": "Published",
+     "t0": 44.68,
+     "t1": 51.044,
+     "gaps": [
+      [
+       45.777,
+       45.978
+      ],
+      [
+       48.108,
+       48.306
+      ]
+     ]
+    },
+    {
+     "cap": "So Leonhard pictures two blows. The first on contact.",
+     "tag": null,
+     "t0": 51.944,
+     "t1": 55.509,
+     "gaps": [
+      [
+       53.663,
+       54.117
+      ]
+     ]
+    },
+    {
+     "cap": "The second, far worse, if the animal keeps moving.",
+     "tag": null,
+     "t0": 56.209,
+     "t1": 59.603,
+     "gaps": [
+      [
+       56.913,
+       57.139
+      ],
+      [
+       57.906,
+       58.113
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "name": "sleep",
+   "t0": 60.253,
+   "t1": 97.684,
+   "lines": [
+    {
+     "cap": "Here is his prediction. Sleep began as the answer.",
+     "tag": null,
+     "t0": 61.003,
+     "t1": 64.279,
+     "gaps": [
+      [
+       62.271,
+       62.72
+      ]
+     ]
+    },
+    {
+     "cap": "You hit something. Every cell stops, at once. The body sinks.",
+     "tag": null,
+     "t0": 64.979,
+     "t1": 70.088,
+     "gaps": [
+      [
+       65.935,
+       66.385
+      ],
+      [
+       67.562,
+       67.764
+      ],
+      [
+       68.492,
+       68.948
+      ]
+     ]
+    },
+    {
+     "cap": "And the order came from bacteria the animal inherits. Their signal was melatonin.",
+     "tag": null,
+     "t0": 70.888,
+     "t1": 75.815,
+     "gaps": [
+      [
+       73.763,
+       74.217
+      ]
+     ]
+    },
+    {
+     "cap": "Researchers have found that a jellyfish sleeps, with no central nervous system.",
+     "tag": "Published",
+     "t0": 76.815,
+     "t1": 81.163,
+     "gaps": [
+      [
+       79.19,
+       79.396
+      ]
+     ]
+    },
+    {
+     "cap": "In the larvae of a marine worm, melatonin lengthens the pauses in swimming at night.",
+     "tag": "Published",
+     "t0": 81.863,
+     "t1": 86.499,
+     "gaps": [
+      [
+       83.512,
+       83.705
+      ]
+     ]
+    },
+    {
+     "cap": "Researchers have found bacteria that make melatonin.",
+     "tag": "Published",
+     "t0": 87.199,
+     "t1": 90.249,
+     "gaps": []
+    },
+    {
+     "cap": "And Hydra raised without its bacteria contracts far less often. Returning them partly restores the rhythm.",
+     "tag": "Published",
+     "t0": 90.949,
+     "t1": 97.034,
+     "gaps": [
+      [
+       94.501,
+       94.955
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "name": "red",
+   "t0": 97.684,
+   "t1": 123.779,
+   "lines": [
+    {
+     "cap": "The next step was to avoid the first blow altogether.",
+     "tag": null,
+     "t0": 98.434,
+     "t1": 101.355,
+     "gaps": []
+    },
+    {
+     "cap": "Leonhard thinks prokaryotes with primitive eyes came first, to tell a real threat from a false alarm.",
+     "tag": null,
+     "t0": 102.055,
+     "t1": 107.728,
+     "gaps": [
+      [
+       105.271,
+       105.477
+      ]
+     ]
+    },
+    {
+     "cap": "Researchers have found that a single cyanobacterium focuses light like a lens, and steers by it.",
+     "tag": "Published",
+     "t0": 108.528,
+     "t1": 114.412,
+     "gaps": [
+      [
+       113.164,
+       113.367
+      ]
+     ]
+    },
+    {
+     "cap": "Then came the ability to see red. See red, and sleep.",
+     "tag": null,
+     "t0": 115.212,
+     "t1": 118.864,
+     "gaps": [
+      [
+       117.047,
+       117.501
+      ],
+      [
+       118.122,
+       118.317
+      ]
+     ]
+    },
+    {
+     "cap": "Leonhard holds that red was the first colour animals could tell apart.",
+     "tag": null,
+     "t0": 119.664,
+     "t1": 123.129,
+     "gaps": []
+    }
+   ]
+  },
+  {
+   "name": "blue",
+   "t0": 123.779,
+   "t1": 143.015,
+   "lines": [
+    {
+     "cap": "And the all clear? Leonhard thinks it was blue, the light that reaches deepest.",
+     "tag": null,
+     "t0": 124.529,
+     "t1": 129.028,
+     "gaps": [
+      [
+       125.398,
+       125.837
+      ],
+      [
+       127.235,
+       127.438
+      ]
+     ]
+    },
+    {
+     "cap": "A jelly could lie dormant in deep water, and wait for it.",
+     "tag": null,
+     "t0": 129.828,
+     "t1": 132.967,
+     "gaps": [
+      [
+       131.842,
+       132.028
+      ]
+     ]
+    },
+    {
+     "cap": "Researchers have found an ancient family of blue-light receptors in corals, tied to the timing of spawning.",
+     "tag": "Published",
+     "t0": 133.767,
+     "t1": 139.49,
+     "gaps": [
+      [
+       137.717,
+       137.935
+      ]
+     ]
+    },
+    {
+     "cap": "Leonhard reads blue as the wake-up signal.",
+     "tag": null,
+     "t0": 140.29,
+     "t1": 142.365,
+     "gaps": []
+    }
+   ]
+  },
+  {
+   "name": "test",
+   "t0": 143.015,
+   "t1": 172.583,
+   "lines": [
+    {
+     "cap": "This can be tested.",
+     "tag": null,
+     "t0": 143.765,
+     "t1": 144.968,
+     "gaps": []
+    },
+    {
+     "cap": "Measure the light beneath a red seaweed. Shine it on a box jellyfish.",
+     "tag": null,
+     "t0": 145.568,
+     "t1": 149.707,
+     "gaps": [
+      [
+       147.528,
+       147.984
+      ]
+     ]
+    },
+    {
+     "cap": "Researchers have found that its eyes carry a single pigment, and cannot tell colours apart.",
+     "tag": "Published",
+     "t0": 150.507,
+     "t1": 155.468,
+     "gaps": [
+      [
+       153.538,
+       153.731
+      ]
+     ]
+    },
+    {
+     "cap": "So if it goes still under that light, the eyes did not do it.",
+     "tag": null,
+     "t0": 156.268,
+     "t1": 159.696,
+     "gaps": [
+      [
+       158.166,
+       158.365
+      ]
+     ]
+    },
+    {
+     "cap": "Then raise the animal without its bacteria. The response should vanish.",
+     "tag": null,
+     "t0": 160.496,
+     "t1": 164.638,
+     "gaps": [
+      [
+       162.787,
+       163.228
+      ]
+     ]
+    },
+    {
+     "cap": "Give the bacteria back, and it should return.",
+     "tag": null,
+     "t0": 165.338,
+     "t1": 168.044,
+     "gaps": [
+      [
+       166.712,
+       166.923
+      ]
+     ]
+    },
+    {
+     "cap": "If the response stays without them, the claim fails.",
+     "tag": null,
+     "t0": 168.844,
+     "t1": 171.933,
+     "gaps": [
+      [
+       170.557,
+       170.763
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "name": "tumor",
+   "t0": 172.583,
+   "t1": 188.335,
+   "lines": [
+    {
+     "cap": "One more part. The first many-celled body, the Great Tumor, was still there.",
+     "tag": null,
+     "t0": 173.333,
+     "t1": 178.239,
+     "gaps": [
+      [
+       174.201,
+       174.647
+      ],
+      [
+       176.15,
+       176.357
+      ],
+      [
+       177.186,
+       177.38
+      ]
+     ]
+    },
+    {
+     "cap": "Leonhard thinks the red algae consumed it entirely, until they began to decline themselves.",
+     "tag": null,
+     "t0": 179.039,
+     "t1": 184.219,
+     "gaps": [
+      [
+       181.697,
+       181.894
+      ]
+     ]
+    },
+    {
+     "cap": "And he thinks its remains may be the coral reef.",
+     "tag": null,
+     "t0": 185.119,
+     "t1": 187.685,
+     "gaps": []
+    }
+   ]
+  },
+  {
+   "name": "close",
+   "t0": 188.335,
+   "t1": 197.392,
+   "lines": [
+    {
+     "cap": "Sleep. The colour red. The pull of blue light.",
+     "tag": null,
+     "t0": 189.085,
+     "t1": 192.28,
+     "gaps": [
+      [
+       189.447,
+       189.953
+      ],
+      [
+       190.702,
+       191.155
+      ]
+     ]
+    },
+    {
+     "cap": "Leonhard reads each one as an answer to the Red Dread.",
+     "tag": null,
+     "t0": 193.18,
+     "t1": 195.792,
+     "gaps": []
+    }
+   ]
+  },
+  {
+   "name": "end",
+   "t0": 197.392,
+   "t1": 204.192,
+   "lines": []
+  }
+ ]
+}

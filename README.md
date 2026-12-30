@@ -23,7 +23,9 @@ Robert Donald Leonhard, J.D., LL.M.
 
 ## The explainer video
 
-[![The Red Dread explainer video on YouTube](https://img.youtube.com/vi/gUTpkWmcR8Q/hqdefault.jpg)](https://youtu.be/gUTpkWmcR8Q)
+[![The Red Dread explainer video on YouTube](media/the-red-dread-preview.webp)](https://youtu.be/gUTpkWmcR8Q)
+
+*The preview above plays by itself and is a silent selection of scenes. Click it for the full film with narration and captions.*
 
 **[Watch The Red Dread on YouTube](https://youtu.be/gUTpkWmcR8Q)** (3½ minutes). A short cartoon of the author's account, made for biologists on 28 December 2026: the spread of red algae and their poisons, the two blows, sleep as a stop-and-sink order signalled by inherited bacteria with melatonin, red as the first colour told apart, blue light as the wake-up signal, the test on a box jellyfish, and the end of the Great Tumor. Lines that report published research carry a "Published" tag; everything else is the author's conjecture. The film leaves out the pushback, which is in [the paper](the-red-dread.md). It also leaves out glaciation, the pigments of red algae and the climb through the poisons; the climb has its own film, [The Layers of the Dread](https://youtu.be/cvFOd14ynE4). The narration is in [media/explainer-script.md](media/explainer-script.md), and the files that build the film are in [media/explainer](media/explainer/).
 

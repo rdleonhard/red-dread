@@ -311,7 +311,7 @@ I use these terms in my own notes. I record them here with the date, 20 December
 | Alchemist | The animal lineage that went up to the red algae, attached and fed on them; set out in After the Red Dread |
 | Apothecary | The team of prokaryotes that made the poisons for the red algae. Settled by the author on 28 December 2026. A ruling of 24 December, recorded in the plan of his book in Claude's summary, had given the name to the crew of the lineage that faced the Dread; his statement of 28 December replaces it. The lineage that faced the Dread is the Alchemist |
 | Rosicrewship | The original crew of the Alchemist. 28 December 2026, in my own words: "The Alchemist's crew is 'Rosicrewship', or 'Ros' for short." And then: "Okay, maybe 'Rosicrewship' describes the original crew of the Alchemist, and 'Ros' explains any lineage evolved from the Alchemist." |
-| Ros | Any lineage evolved from the Alchemist. Short for Rosicrewship |
+| Ros | The crew, and not the hull: the Rosicrewship as it has evolved since, in whatever hull carries it. Short for Rosicrewship. 1 January 2027, in my own words: "Ros is the crew." From 28 December 2026 until then I had put it as any lineage evolved from the Alchemist |
 | Pho | Every lineage that came through the Dread and does not descend from the Alchemist |
 | Crew | The vertically transmitted editing consortium |
 | Hull | The body of a multicellular host |
